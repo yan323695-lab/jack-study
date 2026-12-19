@@ -1,0 +1,1468 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="jack 的学习网站：心理学刷题与陕西专升本英语刷题复习。">
+<!-- PWA：可添加到手机桌面、全屏打开、离线刷题。路径全是相对路径，GitHub Pages 子路径也能用。 -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6efe2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#211c16">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="jack学习">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<title>jack 的学习网站</title>
+<style>
+  :root{
+    --paper:#f6efe2; --paper-2:#fffaf0; --card:#fffdf7; --ink:#2e2a24; --muted:#716552;
+    --line:#e0d0b4; --accent:#ad4b27; --accent-dark:#8f3a1d; --accent-soft:#f2dbc9;
+    --green:#47663f; --green-soft:#e0e9d4; --gold:#8a5f16; --gold-soft:#efe0ba;
+    --red:#a83226; --red-soft:#f5d9d2; --blue:#315f7d; --blue-soft:#dce9ef;
+    --shadow:0 2px 10px rgba(90,64,32,.08),0 12px 32px rgba(90,64,32,.06);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#211c16; --paper-2:#2a241c; --card:#2e2820; --ink:#f0e7d8; --muted:#b8aa94;
+      --line:#4c4031; --accent:#e08a5f; --accent-dark:#eda37c; --accent-soft:#4a3226;
+      --green:#a9c29b; --green-soft:#36412f; --gold:#dcb96a; --gold-soft:#463b24;
+      --red:#f0a198; --red-soft:#4c2c28; --blue:#9fc4d8; --blue-soft:#2d404c;
+      --shadow:0 2px 12px rgba(0,0,0,.32);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:
+      radial-gradient(rgba(120,90,50,.075) 1px,transparent 1px),
+      var(--paper);
+    background-size:22px 22px,auto;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  button:disabled{cursor:not-allowed}
+  a{color:inherit}
+  [hidden]{display:none!important}
+  .wrap{max-width:920px;margin:0 auto;padding:26px 18px 44px}
+  .serif,h1,h2,h3{font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif}
+  h1{margin:0;font-size:clamp(34px,8vw,54px);line-height:1.16;letter-spacing:.02em;font-weight:900}
+  h1:focus,h2:focus{outline:none}
+  .sub{margin:12px 0 0;color:var(--muted);font-size:16px;line-height:1.75;max-width:38em}
+  .rule{height:3px;width:64px;background:var(--accent);border-radius:99px;margin:22px 0 0}
+  .home-head{padding:14px 2px 4px}
+  .eyebrow{margin:0 0 10px;color:var(--accent);font-size:14px;font-weight:800;letter-spacing:.18em}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 14px}
+  .search{flex:1 1 230px;position:relative}
+  .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
+  .search input{
+    width:100%;min-height:50px;padding:12px 14px 12px 42px;font-size:16px;color:var(--ink);
+    background:var(--card);border:1px solid var(--line);border-radius:14px;outline:none;
+  }
+  .search input:focus,.field input:focus,.field select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .search input::placeholder{color:var(--muted)}
+  .add-btn,.primary{
+    min-height:50px;padding:12px 20px;border:0;border-radius:14px;background:var(--accent);color:#fff8ef;
+    font-weight:800;font-size:16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+  }
+  .add-btn svg{width:18px;height:18px}
+  .add-btn:active,.primary:active{transform:translateY(1px)}
+  .ghost{
+    min-height:50px;padding:12px 20px;border-radius:14px;border:1px solid var(--line);
+    background:transparent;color:var(--muted);font-weight:700;font-size:16px;
+  }
+  .chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 18px}
+  .chip{
+    min-height:40px;padding:8px 15px;border-radius:99px;border:1px solid var(--line);
+    background:var(--paper-2);color:var(--muted);font-size:14px;font-weight:700;
+  }
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
+  .chip .n{opacity:.72;margin-left:5px;font-variant-numeric:tabular-nums}
+  .count{margin-left:auto;color:var(--muted);font-size:13px}
+
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .site-card{
+    position:relative;display:flex;flex-direction:column;gap:10px;min-height:218px;padding:22px;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .site-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .site-card:focus-within{outline:3px solid var(--accent-soft);outline-offset:2px}
+  .card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .glyph{
+    width:56px;height:56px;flex:none;display:grid;place-items:center;border-radius:16px;
+    font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:29px;font-weight:900;
+    background:var(--accent-soft);color:var(--accent);
+  }
+  .glyph.green{background:var(--green-soft);color:var(--green)}
+  .glyph.gold{background:var(--gold-soft);color:var(--gold)}
+  .tag{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--muted);border:1px solid var(--line);padding:5px 10px;border-radius:99px;white-space:nowrap}
+  .site-card h2{margin:2px 0 0;font-size:22px;line-height:1.35}
+  .card-link{text-decoration:none}
+  .card-link::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+  .card-link:focus{outline:none}
+  .site-card p{margin:0;color:var(--muted);font-size:15px;line-height:1.7;flex:1}
+  .progress-line{font-size:13.5px;color:var(--green);font-weight:700}
+  .card-foot{display:flex;align-items:center;gap:10px;margin-top:2px;min-height:38px}
+  .file{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:62%}
+  .go{margin-left:auto;display:inline-flex;align-items:center;gap:5px;color:var(--accent);font-weight:800;font-size:14px;white-space:nowrap}
+  .go svg{width:16px;height:16px}
+  .del{
+    position:relative;z-index:2;min-height:38px;padding:7px 12px;border-radius:10px;
+    border:1px solid var(--line);background:var(--paper-2);color:var(--muted);font-size:13px;font-weight:700;
+  }
+  .del.confirm{color:#fff;background:var(--accent);border-color:var(--accent)}
+  .empty{
+    display:none;text-align:center;padding:44px 20px;color:var(--muted);line-height:1.8;
+    border:1.5px dashed var(--line);border-radius:var(--radius);background:var(--paper-2);
+  }
+  .empty.show{display:block}
+  .empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+
+  .panel{display:none;margin:0 0 18px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .panel.open{display:block}
+  .panel h2{margin:0 0 6px;font-size:21px}
+  .hint{margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.75}
+  .form-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:640px){.form-grid{grid-template-columns:1fr 1fr}.form-grid .wide{grid-column:1/-1}}
+  label{display:block;font-size:14px;font-weight:800;margin-bottom:7px}
+  label .opt{color:var(--muted);font-weight:400}
+  .field input,.field select{
+    width:100%;min-height:50px;padding:12px 14px;font-size:16px;color:var(--ink);
+    background:var(--paper-2);border:1px solid var(--line);border-radius:12px;outline:none;
+  }
+  .err{display:none;margin:14px 0 0;color:var(--red);font-size:14px;font-weight:700;line-height:1.6}
+  .err.show{display:block}
+  .form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+  .install-card{
+    margin:24px 0 4px;padding:18px 20px;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);
+  }
+  .install-main{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .install-icon{width:52px;height:52px;flex:none;border-radius:14px}
+  .install-text{flex:1 1 220px;min-width:0}
+  .install-text strong{display:block;font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:19px;line-height:1.35}
+  .install-text span{display:block;margin-top:3px;color:var(--muted);font-size:14px;line-height:1.65}
+  .install-btn{
+    min-height:50px;padding:12px 20px;border:0;border-radius:14px;background:var(--accent);color:#fff8ef;
+    font-weight:800;font-size:16px;display:inline-flex;align-items:center;gap:8px;
+  }
+  .install-btn svg{width:18px;height:18px;flex:none}
+  .install-btn:active{transform:translateY(1px)}
+  .install-steps{display:none;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+  .install-steps.open{display:grid;grid-template-columns:1fr;gap:16px}
+  @media (min-width:640px){.install-steps.open{grid-template-columns:1fr 1fr}}
+  .install-steps h2{margin:0 0 8px;font-size:16px}
+  .install-steps ol{margin:0;padding-left:22px;color:var(--muted);font-size:14.5px;line-height:1.9}
+  .install-steps b{color:var(--ink)}
+  .update-toast{
+    position:fixed;left:50%;transform:translateX(-50%);z-index:60;
+    bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);
+    padding:12px 14px 12px 18px;border-radius:16px;background:var(--ink);color:var(--paper-2);
+    box-shadow:var(--shadow);font-size:14.5px;font-weight:700;line-height:1.5;
+  }
+  .update-toast button{
+    flex:none;min-height:44px;padding:9px 16px;border:0;border-radius:11px;
+    background:var(--accent);color:#fff8ef;font-weight:800;font-size:14.5px;
+  }
+
+  footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;line-height:1.9}
+  footer p{margin:0 0 6px}
+
+  .subnav{
+    position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;
+    margin:-10px -6px 18px;padding:10px 6px;background:color-mix(in srgb,var(--paper) 92%,transparent);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .back-link{
+    display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:9px 14px;border:1px solid var(--line);
+    border-radius:12px;background:var(--card);color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap;
+  }
+  .back-link svg{width:17px;height:17px}
+  .nav-stat{margin-left:auto;color:var(--muted);font-size:13.5px;font-weight:700;text-align:right}
+  .page-head{padding:4px 2px 0}
+  .page-head h1{font-size:clamp(32px,7vw,48px)}
+  .badge{display:inline-flex;align-items:center;min-height:32px;padding:5px 11px;border-radius:99px;background:var(--gold-soft);color:var(--gold);font-size:13px;font-weight:800;margin-top:14px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:24px 0 14px}
+  @media (min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+  .stat .label{color:var(--muted);font-size:13px;font-weight:700}
+  .stat .value{margin-top:5px;font-size:27px;line-height:1.15;font-weight:900;font-variant-numeric:tabular-nums}
+  .stat .value small{font-size:15px;color:var(--muted);font-weight:700}
+  .track{height:10px;background:var(--accent-soft);border-radius:99px;overflow:hidden;margin:8px 0 18px}
+  .fill{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .25s ease}
+  .section-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:30px 2px 14px}
+  .section-head h2{margin:0;font-size:24px}
+  .section-head p{margin:0;color:var(--muted);font-size:14px}
+  .actions-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+  .danger-ghost{min-height:46px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-weight:700}
+  .danger-ghost.confirm{background:var(--red);border-color:var(--red);color:#fff}
+  .note{color:var(--muted);font-size:13.5px;line-height:1.8}
+  .storage-note{display:none;margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:var(--gold-soft);color:var(--ink);font-size:14px;line-height:1.7}
+  .storage-note.show{display:block}
+
+  .question-list{display:grid;gap:14px}
+  .question{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;box-shadow:var(--shadow);scroll-margin-top:82px;
+  }
+  .question.ok{border-color:var(--green)}
+  .question.bad{border-color:var(--red)}
+  .q-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .q-no{font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:24px;font-weight:900;color:var(--accent);line-height:1}
+  .q-meta{color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.04em}
+  .q-state{margin-left:auto;font-size:13px;font-weight:800;color:var(--muted)}
+  .q-state.ok{color:var(--green)} .q-state.bad{color:var(--red)}
+  .stem{margin:0 0 16px;font-size:17px;line-height:1.75;font-weight:650;overflow-wrap:anywhere}
+  .options{display:grid;gap:9px}
+  .option{
+    width:100%;min-height:54px;display:flex;align-items:center;gap:12px;text-align:left;
+    padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2);color:var(--ink);
+    font-size:15.5px;line-height:1.55;overflow-wrap:anywhere;
+  }
+  .option:hover:not(:disabled){border-color:var(--accent)}
+  .option .key{
+    width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:50%;
+    border:1px solid var(--line);background:var(--card);font-weight:900;
+  }
+  .option .opt-text{flex:1}
+  .option .flag{flex:none;font-size:12px;font-weight:900;padding:4px 8px;border-radius:99px;background:var(--card);color:var(--muted)}
+  .option.selected{border-color:var(--accent);background:var(--accent-soft)}
+  .option.selected .key{background:var(--accent);border-color:var(--accent);color:#fff8ef}
+  .option.correct{border-color:var(--green);background:var(--green-soft)}
+  .option.correct .key{background:var(--green);border-color:var(--green);color:#fff}
+  .option.missed{border-color:var(--green);background:var(--green-soft)}
+  .option.missed .key{border-color:var(--green);color:var(--green)}
+  .option.wrong-pick{border-color:var(--red);background:var(--red-soft)}
+  .option.wrong-pick .key{background:var(--red);border-color:var(--red);color:#fff}
+  .option:disabled{opacity:1;color:var(--ink)}
+  .q-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+  .submit-btn,.redo-btn{
+    min-height:48px;padding:11px 19px;border-radius:12px;font-weight:800;font-size:15px;
+  }
+  .submit-btn{border:0;background:var(--accent);color:#fff8ef}
+  .submit-btn:disabled{background:var(--line);color:var(--muted)}
+  .redo-btn{border:1px solid var(--line);background:transparent;color:var(--muted)}
+  .feedback{margin-top:16px;padding:15px 16px;border-radius:14px;line-height:1.75;font-size:15px}
+  .feedback.ok{background:var(--green-soft)}
+  .feedback.bad{background:var(--red-soft)}
+  .feedback .verdict{font-weight:900;margin-bottom:5px}
+  .feedback p{margin:0}
+  .mnemonic{margin-top:10px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent);font-weight:750}
+
+  .mode-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:20px 0 6px}
+  @media (min-width:640px){.mode-grid{grid-template-columns:repeat(3,1fr)}}
+  .mode-btn{
+    min-height:92px;padding:18px;text-align:left;border:1px solid var(--line);border-radius:var(--radius);
+    background:var(--card);color:var(--ink);box-shadow:var(--shadow);
+  }
+  .mode-btn strong{display:block;font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:21px;margin-bottom:6px}
+  .mode-btn span{color:var(--muted);font-size:14px;line-height:1.55}
+  .mode-btn:hover:not(:disabled){border-color:var(--accent)}
+  .mode-btn:disabled{opacity:.55}
+  .cat-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:700px){.cat-grid{grid-template-columns:1fr 1fr}}
+  .cat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:var(--shadow)}
+  .cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .cat-head h3{margin:0;font-size:21px}
+  .freq{color:var(--muted);font-size:13px;font-weight:700;white-space:nowrap}
+  .freq-track{height:7px;background:var(--accent-soft);border-radius:99px;overflow:hidden;margin:13px 0}
+  .freq-fill{height:100%;border-radius:99px}
+  .cat-desc{color:var(--muted);line-height:1.65;font-size:14.5px;min-height:24px}
+  .cat-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13.5px;font-weight:700;margin:13px 0}
+  .cat-start{width:100%;min-height:50px;border:0;border-radius:12px;background:var(--ink);color:var(--paper-2);font-weight:800;font-size:15px}
+
+  .quiz-shell{margin-top:20px}
+  .quiz-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .quiz-count{font-weight:900;font-variant-numeric:tabular-nums}
+  .fav-btn{margin-left:auto;min-height:46px;padding:10px 15px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-weight:800}
+  .fav-btn.on{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}
+  .quit-btn{min-height:46px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-weight:750}
+  .quiz-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .quiz-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .quiz-tag{display:inline-flex;align-items:center;min-height:32px;padding:5px 11px;border-radius:99px;color:#fff;font-size:13px;font-weight:850}
+  .quiz-tag.light{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
+  .quiz-stem{font-size:19px;line-height:1.75;font-weight:700;margin:0 0 18px;overflow-wrap:anywhere}
+  .next-btn{width:100%;min-height:54px;margin-top:16px;border:0;border-radius:14px;background:var(--accent);color:#fff8ef;font-size:16px;font-weight:850}
+  .result-card{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-align:center}
+  .result-score{font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:58px;line-height:1;font-weight:900;color:var(--accent)}
+  .result-score small{font-size:24px;color:var(--muted)}
+  .result-msg{color:var(--muted);line-height:1.75;margin:14px auto 20px;max-width:34em}
+  .result-rows{display:grid;gap:8px;text-align:left;margin:18px 0}
+  .result-row{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);font-size:14.5px}
+  .result-row strong{font-size:15px}
+  .result-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:18px}
+  @media (min-width:640px){.result-actions{grid-template-columns:repeat(3,1fr)}}
+  .result-actions button,.result-actions a{min-height:52px;border-radius:13px;font-weight:850;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 16px}
+  .result-primary{border:0;background:var(--accent);color:#fff8ef}
+  .result-secondary{border:1px solid var(--line);background:transparent;color:var(--ink)}
+  .result-secondary:disabled{opacity:.5}
+
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px}
+    .question,.quiz-card{padding:17px}
+    .site-card{padding:19px;min-height:205px}
+    .nav-stat{display:none}
+    .result-row{gap:9px;padding:11px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .site-card,.fill{transition:none}
+    .site-card:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section id="view-home" class="view" aria-labelledby="home-title">
+    <header class="home-head">
+      <p class="eyebrow">学习目录</p>
+      <h1 id="home-title" tabindex="-1">jack 的学习网站</h1>
+      <p class="sub">心理学和英语刷题都收在这里，点一张卡片就能开始。刷题记录保存在你自己的浏览器里，换一台设备会重新开始。</p>
+      <div class="rule"></div>
+    </header>
+
+    <section class="install-card" id="install-card" aria-labelledby="install-title">
+      <div class="install-main">
+        <img class="install-icon" src="data:image/png;base64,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" alt="" width="52" height="52">
+        <div class="install-text">
+          <strong id="install-title">加到手机桌面，像 App 一样打开</strong>
+          <span>桌面上多一个「jack学习」图标，点开全屏刷题，没网也能刷。</span>
+        </div>
+        <button class="install-btn" id="install-btn" type="button" aria-expanded="false" aria-controls="install-steps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          添加到手机桌面
+        </button>
+      </div>
+      <div class="install-steps" id="install-steps">
+        <div id="install-steps-android">
+          <h2>安卓手机（Chrome / 国产浏览器）</h2>
+          <ol>
+            <li>用浏览器打开这个网站</li>
+            <li>点浏览器右上角的 <b>⋮ 菜单</b>（国产浏览器多在底部菜单里）</li>
+            <li>点 <b>「添加到主屏幕」</b>或<b>「安装应用」</b></li>
+            <li>确认后，桌面上就会出现「jack学习」</li>
+          </ol>
+        </div>
+        <div id="install-steps-ios">
+          <h2>iPhone（Safari）</h2>
+          <ol>
+            <li>用 <b>Safari</b> 打开这个网站</li>
+            <li>点底部中间的 <b>分享按钮</b>（方框加向上箭头）</li>
+            <li>往下滑，点 <b>「添加到主屏幕」</b></li>
+            <li>点右上角「添加」，桌面上就会出现「jack学习」</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="搜索网页，比如：英语、心理学" aria-label="搜索网页" autocomplete="off">
+      </div>
+      <button class="add-btn" id="toggle-add" type="button" aria-expanded="false" aria-controls="add-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        添加网页
+      </button>
+    </div>
+
+    <section class="panel" id="add-panel" aria-labelledby="add-title">
+      <h2 id="add-title">添加一个网页</h2>
+      <p class="hint">填好名字和完整链接，就能把其他学习网页加到首页。自己添加的卡片只保存在当前浏览器里，只有你自己能看到；想让所有打开网站的人都看到，需要让 Muse 更新网站后再重新分享。</p>
+      <form id="add-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name">网页名字</label>
+            <input id="f-name" type="text" placeholder="比如：高数公式速记" maxlength="40" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="f-link">网页链接</label>
+            <input id="f-link" type="text" placeholder="比如：https://example.com/notes" maxlength="500" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <div class="field wide">
+            <label for="f-desc">一句话说明 <span class="opt">（可不填）</span></label>
+            <input id="f-desc" type="text" placeholder="这个网页是干什么用的" maxlength="80" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="f-cat">分类</label>
+            <select id="f-cat">
+              <option value="学习" selected>学习</option>
+              <option value="工具">工具</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+        </div>
+        <p class="err" id="form-err" role="alert"></p>
+        <div class="form-actions">
+          <button class="primary" type="submit">加到首页</button>
+          <button class="ghost" type="button" id="cancel-add">取消</button>
+        </div>
+      </form>
+    </section>
+
+    <nav class="chips" aria-label="按分类筛选">
+      <button class="chip" type="button" data-home-cat="全部" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-home-cat="学习" aria-pressed="false">学习</button>
+      <button class="chip" type="button" data-home-cat="工具" aria-pressed="false">工具</button>
+      <button class="chip" type="button" data-home-cat="其他" aria-pressed="false">其他</button>
+      <span class="count" id="home-count"></span>
+    </nav>
+
+    <main class="grid" id="home-grid"></main>
+    <div class="empty" id="home-empty">
+      <strong>没有找到这样的网页</strong>
+      换个关键词试试，或者点「添加网页」把新页面加进来。
+    </div>
+
+    <footer>
+      <p>心理学 45 题、英语 60 题都在这个网站里，不用另外下载文件。</p>
+      <p>每个人的进度、错题和收藏都只存在自己的浏览器中，不会互相影响。</p>
+    </footer>
+  </section>
+
+  <section id="view-psychology" class="view" aria-labelledby="psych-title" hidden>
+    <div class="subnav">
+      <a class="back-link" href="#home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        返回首页
+      </a>
+      <span class="nav-stat" id="psych-nav-stat"></span>
+    </div>
+    <header class="page-head">
+      <p class="eyebrow">心卷</p>
+      <h1 id="psych-title" tabindex="-1">心理学刷题</h1>
+      <p class="sub">共 45 题：30 道单选、15 道多选，每题 2 分。单选点选后立即判对错；多选可以多选，选完再提交，少选、错选都不得分。</p>
+    </header>
+    <div class="storage-note" id="psych-storage-note">这台浏览器没有保存记录，本次作答仍可判分，但关掉页面后进度不会保留。</div>
+    <div class="stats" id="psych-stats"></div>
+    <div class="track" role="progressbar" aria-label="心理学完成进度" aria-valuemin="0" aria-valuemax="100" id="psych-progress"><div class="fill" id="psych-fill"></div></div>
+    <nav class="chips" id="psych-filters" aria-label="按题型和状态筛选"></nav>
+    <div class="actions-row">
+      <button class="danger-ghost" id="psych-reset" type="button">清空心理学记录</button>
+      <span class="note">答完的题可以点「再做一次」重新作答。</span>
+    </div>
+    <main id="psych-list"></main>
+    <p class="note" style="margin-top:26px">题目、答案和解析按原题库保留。若老师讲义与某一题不一致，以讲义为准。</p>
+  </section>
+
+  <section id="view-english" class="view" aria-labelledby="english-title" hidden>
+    <div class="subnav">
+      <a class="back-link" href="#home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        返回首页
+      </a>
+      <span class="nav-stat" id="english-nav-stat"></span>
+    </div>
+    <header class="page-head">
+      <p class="eyebrow">陕西专升本英语</p>
+      <h1 id="english-title" tabindex="-1">英语刷题复习</h1>
+      <p class="sub">按前 6 大高频考点整理的 60 道练习题，每类 10 题。答完立即看解析和速记，错题会自动进入错题本。</p>
+      <span class="badge">仿真练习题，非真题原题</span>
+    </header>
+    <div class="storage-note" id="english-storage-note">这台浏览器没有保存记录，本次刷题仍可进行，但关掉页面后进度、错题和收藏不会保留。</div>
+
+    <div id="english-menu">
+      <div class="stats" id="english-stats"></div>
+      <div class="track" role="progressbar" aria-label="英语总进度" aria-valuemin="0" aria-valuemax="100" id="english-progress"><div class="fill" id="english-fill"></div></div>
+      <div class="mode-grid">
+        <button class="mode-btn" id="english-random" type="button">
+          <strong>随机刷 20 题</strong>
+          <span>六大考点混合抽题，适合快速热身。</span>
+        </button>
+        <button class="mode-btn" id="english-wrong" type="button">
+          <strong>错题重刷</strong>
+          <span id="english-wrong-count">暂无错题</span>
+        </button>
+        <button class="mode-btn" id="english-fav" type="button">
+          <strong>收藏重刷</strong>
+          <span id="english-fav-count">暂无收藏</span>
+        </button>
+      </div>
+
+      <div class="section-head">
+        <h2>按考点刷</h2>
+        <p>考频是 2019—2026 年 480 道真题单选中该考点出现的题数。</p>
+      </div>
+      <div class="cat-grid" id="english-cats"></div>
+
+      <div class="actions-row" style="margin-top:24px">
+        <button class="danger-ghost" id="english-reset" type="button">重置英语全部记录</button>
+        <span class="note">进度、错题和收藏只保存在当前浏览器。</span>
+      </div>
+    </div>
+
+    <div id="english-quiz" class="quiz-shell" hidden>
+      <div class="quiz-toolbar">
+        <span class="quiz-count" id="quiz-count"></span>
+        <button class="fav-btn" id="quiz-fav" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="quit-btn" id="quiz-quit" type="button">退出本轮</button>
+      </div>
+      <div class="track" role="progressbar" aria-label="本轮答题进度" aria-valuemin="0" aria-valuemax="100" id="quiz-progress"><div class="fill" id="quiz-fill"></div></div>
+      <article class="quiz-card">
+        <div class="quiz-tags">
+          <span class="quiz-tag" id="quiz-cat"></span>
+          <span class="quiz-tag light" id="quiz-tag"></span>
+        </div>
+        <p class="quiz-stem" id="quiz-stem"></p>
+        <div class="options" id="quiz-options"></div>
+        <div id="quiz-feedback"></div>
+        <button class="next-btn" id="quiz-next" type="button" hidden>下一题</button>
+      </article>
+    </div>
+
+    <div id="english-result" hidden>
+      <section class="result-card" aria-labelledby="result-title">
+        <h2 id="result-title" tabindex="-1" style="margin:0 0 16px;font-size:26px">本轮结果</h2>
+        <div class="result-score"><span id="result-correct">0</span><small> / <span id="result-total">0</span> 题答对</small></div>
+        <p class="result-msg" id="result-msg"></p>
+        <div class="result-rows" id="result-rows"></div>
+        <div class="result-actions">
+          <button class="result-primary" id="result-again" type="button">再来一轮</button>
+          <button class="result-secondary" id="result-wrong" type="button">刷错题本</button>
+          <button class="result-secondary" id="result-menu" type="button">回英语菜单</button>
+        </div>
+      </section>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var PSYCH_DATA = {"choices":[{"id":"s1","kind":"single","no":1,"points":2,"stem":"学生小周在一次重要的绘画比赛中落选，此后一个多月里情绪低落、反应迟缓、上课提不起精神。这类心理现象在心理学中属于（ ）。","options":[{"key":"A","text":"心理过程"},{"key":"B","text":"个性心理"},{"key":"C","text":"心理状态"},{"key":"D","text":"能力特征"}],"answer":["C"],"explain":"持续一段时间、尚未稳定为个性的心理活动，属于心理状态。心理过程偏一时的活动，个性心理则相对稳定。"},{"id":"s2","kind":"single","no":2,"points":2,"stem":"心理学既是一门自然科学，又是一门（ ）。","options":[{"key":"A","text":"人文科学"},{"key":"B","text":"社会科学"},{"key":"C","text":"思维科学"},{"key":"D","text":"技术科学"}],"answer":["B"],"explain":"心理学研究自然的生理机制，也研究社会中的人，所以既是自然科学，又是社会科学。"},{"id":"s3","kind":"single","no":3,"points":2,"stem":"认为整体大于部分之和、反对把心理现象分解为元素的心理学派是（ ）。","options":[{"key":"A","text":"构造主义"},{"key":"B","text":"机能主义"},{"key":"C","text":"格式塔心理学"},{"key":"D","text":"行为主义"}],"answer":["C"],"explain":"格式塔心理学强调整体不等于部分之和。构造主义恰恰主张把意识分解为元素。"},{"id":"s4","kind":"single","no":4,"points":2,"stem":"人的认识过程包括感觉、知觉、记忆、想象和（ ）。","options":[{"key":"A","text":"思维"},{"key":"B","text":"情绪"},{"key":"C","text":"意志"},{"key":"D","text":"性格"}],"answer":["A"],"explain":"认识过程是感觉、知觉、记忆、想象、思维。情绪情感和意志是另外两类心理过程，性格属于个性。"},{"id":"s5","kind":"single","no":5,"points":2,"stem":"在自然条件下，有目的、有计划地观察被试的外部表现，以了解其心理活动的方法是（ ）。","options":[{"key":"A","text":"观察法"},{"key":"B","text":"实验法"},{"key":"C","text":"测验法"},{"key":"D","text":"个案法"}],"answer":["A"],"explain":"题干强调自然条件、有目的有计划地看外部表现，这是观察法。实验法要主动控制变量。"},{"id":"s6","kind":"single","no":6,"points":2,"stem":"“心理学有一个漫长的过去，但只有短暂的历史”，这句话出自（ ）。","options":[{"key":"A","text":"冯特"},{"key":"B","text":"艾宾浩斯"},{"key":"C","text":"华生"},{"key":"D","text":"弗洛伊德"}],"answer":["B"],"explain":"这句话是艾宾浩斯的名言：心理学思想很古老，但作为独立科学的历史很短（一般从1879年冯特建实验室算起）。"},{"id":"s7","kind":"single","no":7,"points":2,"stem":"被称为心理学“第三势力”，强调自我实现、主张研究人的整体的人性的是（ ）。","options":[{"key":"A","text":"行为主义"},{"key":"B","text":"精神分析"},{"key":"C","text":"人本主义"},{"key":"D","text":"机能主义"}],"answer":["C"],"explain":"行为主义与精神分析是前两股势力，人本主义被称为第三势力，代表人物有马斯洛、罗杰斯。"},{"id":"s8","kind":"single","no":8,"points":2,"stem":"脊神经和脑神经的对数分别为（ ）。","options":[{"key":"A","text":"31对、12对"},{"key":"B","text":"12对、31对"},{"key":"C","text":"31对、10对"},{"key":"D","text":"30对、12对"}],"answer":["A"],"explain":"脊神经31对，脑神经12对。题干顺序是先脊神经、后脑神经。"},{"id":"s9","kind":"single","no":9,"points":2,"stem":"当刺激过强或作用时间过长，超过神经细胞兴奋的限度时，兴奋转为抑制。这种抑制属于（ ）。","options":[{"key":"A","text":"外抑制"},{"key":"B","text":"超限抑制"},{"key":"C","text":"消退抑制"},{"key":"D","text":"分化抑制"}],"answer":["B"],"explain":"刺激过强或过久使兴奋转为抑制，是超限抑制（保护性抑制）。外抑制来自新异刺激，消退抑制来自强化停止。"},{"id":"s10","kind":"single","no":10,"points":2,"stem":"分泌生长激素、对全身生长发育起调节作用，因而被称为“主腺”的内分泌腺是（ ）。","options":[{"key":"A","text":"甲状腺"},{"key":"B","text":"垂体"},{"key":"C","text":"肾上腺"},{"key":"D","text":"性腺"}],"answer":["B"],"explain":"垂体分泌生长激素，并能调节其他内分泌腺，被称为内分泌腺的“主腺”。"},{"id":"s11","kind":"single","no":11,"points":2,"stem":"丘脑是（ ）。","options":[{"key":"A","text":"皮层下感觉中枢"},{"key":"B","text":"皮层下运动中枢"},{"key":"C","text":"植物性神经的皮层下中枢"},{"key":"D","text":"生命中枢"}],"answer":["A"],"explain":"丘脑是皮层下感觉中枢。植物性神经的皮层下中枢是下丘脑，生命中枢在脑干。"},{"id":"s12","kind":"single","no":12,"points":2,"stem":"实现反射活动的神经通路称为（ ）。","options":[{"key":"A","text":"反射"},{"key":"B","text":"反射弧"},{"key":"C","text":"传导"},{"key":"D","text":"突触"}],"answer":["B"],"explain":"反射弧是完成反射的神经通路，包括感受器、传入神经、神经中枢、传出神经和效应器。"},{"id":"s13","kind":"single","no":13,"points":2,"stem":"1958年提出注意的过滤器（单通道）理论的心理学家是（ ）。","options":[{"key":"A","text":"卡内曼"},{"key":"B","text":"布罗德本特"},{"key":"C","text":"冯特"},{"key":"D","text":"艾宾浩斯"}],"answer":["B"],"explain":"布罗德本特1958年提出过滤器模型，认为注意是单通道的。卡内曼提出的是认知资源（能量）理论。"},{"id":"s14","kind":"single","no":14,"points":2,"stem":"学生上课时能长时间把注意集中在听讲上，不易受周围干扰，这体现的注意品质是（ ）。","options":[{"key":"A","text":"注意的广度"},{"key":"B","text":"注意的稳定性"},{"key":"C","text":"注意的分配"},{"key":"D","text":"注意的转移"}],"answer":["B"],"explain":"长时间保持在同一对象上、抗干扰，是注意的稳定性。"},{"id":"s15","kind":"single","no":15,"points":2,"stem":"学生一边听老师讲解，一边记笔记，还能兼顾看范画。这主要体现的注意品质是（ ）。","options":[{"key":"A","text":"注意的广度"},{"key":"B","text":"注意的稳定性"},{"key":"C","text":"注意的分配"},{"key":"D","text":"注意的转移"}],"answer":["C"],"explain":"同一时间把注意指向几项活动，是注意的分配。广度是一瞬间把握对象的数量。"},{"id":"s16","kind":"single","no":16,"points":2,"stem":"韦伯定律 K = ΔI / I 表明，差别感觉阈限与原刺激强度的关系是（ ）。","options":[{"key":"A","text":"成正比"},{"key":"B","text":"成反比"},{"key":"C","text":"没有关系"},{"key":"D","text":"成平方关系"}],"answer":["A"],"explain":"ΔI / I = K（常数），所以差别感觉阈限 ΔI 与原刺激强度 I 成正比。"},{"id":"s17","kind":"single","no":17,"points":2,"stem":"闭上眼睛也能感知自己手臂抬起、身体转动的位置和状态，这属于（ ）。","options":[{"key":"A","text":"肤觉"},{"key":"B","text":"运动觉"},{"key":"C","text":"平衡觉"},{"key":"D","text":"机体觉"}],"answer":["B"],"explain":"运动觉反映身体各部分的位置、运动和肌肉紧张。平衡觉主要管头部位置和身体平衡，机体觉是内脏感觉。"},{"id":"s18","kind":"single","no":18,"points":2,"stem":"电影胶片上一幅幅静止的画面连续放映，观众却看到连续不断的运动。这属于（ ）。","options":[{"key":"A","text":"真动知觉"},{"key":"B","text":"动景运动"},{"key":"C","text":"诱发运动"},{"key":"D","text":"运动后效"}],"answer":["B"],"explain":"静止画面按一定速度相继呈现而被看成连续运动，是动景运动（似动）。电影是典型例子。"},{"id":"s19","kind":"single","no":19,"points":2,"stem":"人估计时间长短、判断事物先后顺序的能力属于（ ）。","options":[{"key":"A","text":"空间知觉"},{"key":"B","text":"时间知觉"},{"key":"C","text":"运动知觉"},{"key":"D","text":"方位知觉"}],"answer":["B"],"explain":"对时间延续、顺序和长短的反映是时间知觉。"},{"id":"s20","kind":"single","no":20,"points":2,"stem":"由“春天”想到“花朵”，由“教室”想到“黑板”，这种联想属于（ ）。","options":[{"key":"A","text":"接近律"},{"key":"B","text":"相似律"},{"key":"C","text":"对比律"},{"key":"D","text":"因果律"}],"answer":["A"],"explain":"在时间或空间上经常一起出现的事物容易互相唤起，是接近律。春天与花、教室与黑板都是接近联想。"},{"id":"s21","kind":"single","no":21,"points":2,"stem":"瞬时记忆的保持时间大约为（ ）。","options":[{"key":"A","text":"0.25～2秒"},{"key":"B","text":"1分钟以内"},{"key":"C","text":"5分钟左右"},{"key":"D","text":"1小时以上"}],"answer":["A"],"explain":"瞬时记忆（感觉记忆）大约保持0.25～2秒。1分钟以内通常指短时记忆。"},{"id":"s22","kind":"single","no":22,"points":2,"stem":"对感知过的事物再度呈现时能够辨认出来，这属于记忆过程中的（ ）。","options":[{"key":"A","text":"识记"},{"key":"B","text":"保持"},{"key":"C","text":"再认"},{"key":"D","text":"回忆"}],"answer":["C"],"explain":"事物再度呈现时能辨认，是再认。不在眼前而在头脑中重现，才是回忆。"},{"id":"s23","kind":"single","no":23,"points":2,"stem":"思维的基本特征是（ ）。","options":[{"key":"A","text":"间接性和概括性"},{"key":"B","text":"独特性和新颖性"},{"key":"C","text":"指向性和集中性"},{"key":"D","text":"稳定性和灵活性"}],"answer":["A"],"explain":"思维的两大基本特征是间接性和概括性。指向性与集中性是注意的特点，独特性与新颖性多用来描述创造想象。"},{"id":"s24","kind":"single","no":24,"points":2,"stem":"根据语言文字的描述或图样示意，在头脑中形成相应新形象的过程是（ ）。","options":[{"key":"A","text":"再造想象"},{"key":"B","text":"创造想象"},{"key":"C","text":"幻想"},{"key":"D","text":"无意想象"}],"answer":["A"],"explain":"依据词语、图样等已有描述形成新形象，是再造想象。创造想象不依赖现成描述，要独立构思。"},{"id":"s25","kind":"single","no":25,"points":2,"stem":"认为情绪是内脏器官活动变化的结果，“因为发抖，所以害怕”的理论是（ ）。","options":[{"key":"A","text":"坎农—巴德学说"},{"key":"B","text":"詹姆士—兰格学说"},{"key":"C","text":"阿诺德认知评估说"},{"key":"D","text":"沙赫特激活—归因说"}],"answer":["B"],"explain":"詹姆士—兰格学说认为生理变化在先、情绪体验在后，即“因为发抖，所以害怕”。"},{"id":"s26","kind":"single","no":26,"points":2,"stem":"既想参加绘画比赛展示自己，又害怕画不好被人笑话。这种动机冲突属于（ ）。","options":[{"key":"A","text":"双趋冲突"},{"key":"B","text":"双避冲突"},{"key":"C","text":"趋避冲突"},{"key":"D","text":"多重趋避冲突"}],"answer":["C"],"explain":"同一目标既想接近又想回避，是趋避冲突。双趋是两个目标都想要，双避是两个目标都想躲开。"},{"id":"s27","kind":"single","no":27,"points":2,"stem":"自我意识结构中，个体对自己的行为进行监督、控制与检查，属于（ ）。","options":[{"key":"A","text":"自我认识"},{"key":"B","text":"自我体验"},{"key":"C","text":"自我监控"},{"key":"D","text":"自我评价"}],"answer":["C"],"explain":"监督、控制和检查自己的行为，是自我监控（自我调控）。自我评价属于自我认识，自我体验是情感体验。"},{"id":"s28","kind":"single","no":28,"points":2,"stem":"受生物因素影响较大、主要作用是学习新知识和解决新问题的智力是（ ）。","options":[{"key":"A","text":"晶体智力"},{"key":"B","text":"流体智力"},{"key":"C","text":"特殊能力"},{"key":"D","text":"潜在能力"}],"answer":["B"],"explain":"卡特尔所说的流体智力受生理、遗传影响较大，用于应付新情境、解决新问题。晶体智力更多依赖经验和知识。"},{"id":"s29","kind":"single","no":29,"points":2,"stem":"性情急躁、缺乏耐性、时间紧迫感强、成就欲高、常处于紧张状态的人格类型是（ ）。","options":[{"key":"A","text":"A型"},{"key":"B","text":"B型"},{"key":"C","text":"C型"},{"key":"D","text":"T型"}],"answer":["A"],"explain":"A型人格急躁、好胜、时间紧迫。B型松弛，C型压抑顺从，T型追求刺激。"},{"id":"s30","kind":"single","no":30,"points":2,"stem":"奥尔波特认为一个人最典型、最具概括性的特质是（ ）。","options":[{"key":"A","text":"中心特质"},{"key":"B","text":"首要特质"},{"key":"C","text":"次要特质"},{"key":"D","text":"共同特质"}],"answer":["B"],"explain":"首要特质支配一个人的多数行为，最典型、最具概括性。中心特质约五到十个，次要特质只在特定情境出现。"},{"id":"m1","kind":"multi","no":1,"points":2,"stem":"心理学常用的研究方法包括（ ）。","options":[{"key":"A","text":"观察法"},{"key":"B","text":"实验法"},{"key":"C","text":"测验法"},{"key":"D","text":"调查法"},{"key":"E","text":"活动产品分析法"}],"answer":["A","B","C","D","E"],"explain":"观察、实验、测验、调查、活动产品分析都是心理学常用方法。本题五个选项都正确，少选不得分。"},{"id":"m2","kind":"multi","no":2,"points":2,"stem":"下列关于心理学性质的表述，正确的有（ ）。","options":[{"key":"A","text":"是一门古老的学问"},{"key":"B","text":"是一门年轻的科学"},{"key":"C","text":"既是自然科学又是社会科学"},{"key":"D","text":"既是理论科学又是应用科学"},{"key":"E","text":"只研究异常心理现象"}],"answer":["A","B","C","D"],"explain":"心理学思想古老、作为科学则年轻，兼有自然与社会、理论与应用两重性质。它主要研究一般心理现象，不是只研究异常心理。"},{"id":"m3","kind":"multi","no":3,"points":2,"stem":"下列属于感觉现象的有（ ）。","options":[{"key":"A","text":"感觉适应"},{"key":"B","text":"后像"},{"key":"C","text":"感觉对比"},{"key":"D","text":"感觉掩蔽"},{"key":"E","text":"动景运动"}],"answer":["A","B","C","D"],"explain":"适应、后像、对比、掩蔽都是感觉现象。动景运动是似动知觉，属于知觉而不是感觉。"},{"id":"m4","kind":"multi","no":4,"points":2,"stem":"下列关于识记分类的表述，正确的有（ ）。","options":[{"key":"A","text":"根据识记时有无预定目的，可分为无意识记和有意识记"},{"key":"B","text":"根据是否理解材料的意义，可分为机械识记和意义识记"},{"key":"C","text":"无意识记是有目的、需意志努力的识记"},{"key":"D","text":"一般说来，意义识记的效果优于机械识记"},{"key":"E","text":"一般说来，有意识记的效果优于无意识记"}],"answer":["A","B","D","E"],"explain":"C说反了：有目的、需意志努力的是有意识记。无意识记没有预定目的，也不需要意志努力。"},{"id":"m5","kind":"multi","no":5,"points":2,"stem":"关于记忆生理机制的主要学说包括（ ）。","options":[{"key":"A","text":"定位说"},{"key":"B","text":"均势说"},{"key":"C","text":"突触生长说"},{"key":"D","text":"分子说"},{"key":"E","text":"激素说"}],"answer":["A","B","C","D"],"explain":"教材中记忆生理机制的主要学说是定位说、均势说、突触生长说和分子说。激素说不是这一组学说。"},{"id":"m6","kind":"multi","no":6,"points":2,"stem":"思维的品质包括（ ）。","options":[{"key":"A","text":"广阔性"},{"key":"B","text":"深刻性"},{"key":"C","text":"灵活性"},{"key":"D","text":"稳定性"},{"key":"E","text":"批判性"}],"answer":["A","B","C","E"],"explain":"广阔性、深刻性、灵活性、批判性都是思维品质。稳定性是注意的品质，不是思维品质。"},{"id":"m7","kind":"multi","no":7,"points":2,"stem":"想象的功能包括（ ）。","options":[{"key":"A","text":"补充功能"},{"key":"B","text":"预见功能"},{"key":"C","text":"代替功能"},{"key":"D","text":"强化功能"},{"key":"E","text":"评价功能"}],"answer":["A","B","C"],"explain":"想象的基本功能是预见、补充和代替。强化、评价不是想象功能的标准提法（有的教材另列调节功能，但不在本题选项中）。"},{"id":"m8","kind":"multi","no":8,"points":2,"stem":"下列属于人的高级情感的有（ ）。","options":[{"key":"A","text":"道德感"},{"key":"B","text":"理智感"},{"key":"C","text":"美感"},{"key":"D","text":"心境"},{"key":"E","text":"应激"}],"answer":["A","B","C"],"explain":"高级社会性情感是道德感、理智感、美感。心境和应激是情绪状态，不是高级情感。"},{"id":"m9","kind":"multi","no":9,"points":2,"stem":"下列属于情绪的外部表现的有（ ）。","options":[{"key":"A","text":"面部表情"},{"key":"B","text":"体态表情"},{"key":"C","text":"言语表情"},{"key":"D","text":"呼吸变化"},{"key":"E","text":"心跳加快"}],"answer":["A","B","C"],"explain":"情绪的外部表现指表情：面部表情、体态（身段）表情、言语表情。呼吸和心跳是生理变化，不是外部表情。"},{"id":"m10","kind":"multi","no":10,"points":2,"stem":"个性心理特征包括（ ）。","options":[{"key":"A","text":"能力"},{"key":"B","text":"气质"},{"key":"C","text":"性格"},{"key":"D","text":"需要"},{"key":"E","text":"兴趣"}],"answer":["A","B","C"],"explain":"个性心理特征是能力、气质、性格。需要和兴趣属于个性倾向性。"},{"id":"m11","kind":"multi","no":11,"points":2,"stem":"马斯洛需要层次理论中属于缺失性需要的有（ ）。","options":[{"key":"A","text":"生理的需要"},{"key":"B","text":"安全的需要"},{"key":"C","text":"归属与爱的需要"},{"key":"D","text":"尊重的需要"},{"key":"E","text":"自我实现的需要"}],"answer":["A","B","C","D"],"explain":"生理、安全、归属与爱、尊重是缺失性需要。自我实现是成长性需要。"},{"id":"m12","kind":"multi","no":12,"points":2,"stem":"下列关于智力理论的表述，正确的有（ ）。","options":[{"key":"A","text":"斯皮尔曼提出智力由G因素和S因素构成"},{"key":"B","text":"卡特尔把智力分为流体智力和晶体智力"},{"key":"C","text":"吉尔福特提出智力三维结构模型"},{"key":"D","text":"加德纳提出智力三元理论"},{"key":"E","text":"斯滕伯格提出多元智力理论"}],"answer":["A","B","C"],"explain":"D、E把人说反了：加德纳提出多元智力理论，斯滕伯格提出三元智力理论。"},{"id":"m13","kind":"multi","no":13,"points":2,"stem":"下列关于智力测验的表述，正确的有（ ）。","options":[{"key":"A","text":"比奈和西蒙于1905年编制了世界上第一个正式的智力测验"},{"key":"B","text":"推孟修订的斯坦福—比奈量表采用比率智商"},{"key":"C","text":"韦克斯勒提出了离差智商的概念"},{"key":"D","text":"离差智商假设智商服从平均数为100、标准差为15的正态分布"},{"key":"E","text":"斯坦福—比奈量表使用的是离差智商"}],"answer":["A","B","C","D"],"explain":"1905年比奈—西蒙量表是第一个正式智力测验；推孟的斯坦福—比奈用比率智商；离差智商由韦克斯勒推广，常模为平均数100、标准差15。教材把斯坦福—比奈与比率智商对应，故不选E。"},{"id":"m14","kind":"multi","no":14,"points":2,"stem":"下列属于投射测验的有（ ）。","options":[{"key":"A","text":"明尼苏达多相人格测验（MMPI）"},{"key":"B","text":"爱德华个人兴趣量表（EPPS）"},{"key":"C","text":"罗夏克墨迹测验"},{"key":"D","text":"主题统觉测验（TAT）"},{"key":"E","text":"卡特尔16种人格因素调查表"}],"answer":["C","D"],"explain":"罗夏克墨迹测验和主题统觉测验是投射测验。MMPI、EPPS、16PF都是自陈量表。"},{"id":"m15","kind":"multi","no":15,"points":2,"stem":"奥尔波特把个人特质分为（ ）。","options":[{"key":"A","text":"首要特质"},{"key":"B","text":"中心特质"},{"key":"C","text":"次要特质"},{"key":"D","text":"共同特质"},{"key":"E","text":"根源特质"}],"answer":["A","B","C"],"explain":"奥尔波特把个人特质分为首要、中心、次要三类。共同特质与个人特质相对，根源特质是卡特尔的概念。"}]};
+  var ENGLISH_DATA = {"categories":[{"key":"vocab","name":"词汇短语","freq":151,"desc":"固定搭配、短语动词、词义辨析"},{"key":"nonfinite","name":"非谓语动词","freq":71,"desc":"不定式、动名词、分词作状语"},{"key":"tense","name":"时态语态","freq":44,"desc":"完成时、进行时、被动语态"},{"key":"clause","name":"状语从句与连词","freq":41,"desc":"条件、让步、目的、结果从句"},{"key":"wordclass","name":"词法小类","freq":39,"desc":"冠词、代词、比较级、数词"},{"key":"subjunctive","name":"虚拟语气","freq":36,"desc":"if 条件句、wish、suggest that"}],"questions":[{"id":"v1","category":"vocab","tag":"短语动词 put","stem":"The manager decided to ______ the meeting until next Monday because several members were absent.","options":["put off","put up","put on","put out"],"answer":0,"explanation":"put off 意为“推迟、延期”，与 until next Monday 的时间状语呼应。put up 张贴/搭建，put on 穿上/上演，put out 扑灭。易错点：四个短语只差介词，必须连同宾语 meeting 一起记。","mnemonic":"put off 推迟——把事往后“off”推。"},{"id":"v2","category":"vocab","tag":"固定搭配 take...into account","stem":"We must take the cost ______ account before making a final decision.","options":["on","for","into","with"],"answer":2,"explanation":"take sth into account 是固定搭配“把……考虑在内”，介词只能用 into。易错点：不要和 on account of（因为）混淆。","mnemonic":"考虑进账里，into account。"},{"id":"v3","category":"vocab","tag":"result in 与 result from","stem":"The traffic accident ______ his careless driving.","options":["resulted in","resulted from","resulted to","resulted with"],"answer":1,"explanation":"主语是事故（结果），空格后是原因，用 result from（由……引起）；result in 后面接结果。易错点：先判断空格前后谁是因、谁是果。","mnemonic":"from 引出源头原因，in 指向结果。"},{"id":"v4","category":"vocab","tag":"be familiar with","stem":"I am not familiar ______ this kind of software, so I need some time to learn it.","options":["with","to","for","at"],"answer":0,"explanation":"人作主语用 be familiar with（熟悉某物）；物作主语、后面接人时用 be familiar to。易错点：先看主语是人还是物。","mnemonic":"人 with 物，物 to 人。"},{"id":"v5","category":"vocab","tag":"prefer...to...","stem":"I prefer tea ______ coffee because coffee keeps me awake at night.","options":["than","to","over","against"],"answer":1,"explanation":"prefer A to B 是固定结构“比起 B 更喜欢 A”，介词用 to 不用 than。易错点：受 more...than 的影响误选 than。","mnemonic":"prefer 后面跟 to，千万别用 than。"},{"id":"v6","category":"vocab","tag":"make up for","stem":"He worked extra hours to make ______ the time he had lost during his illness.","options":["up with","out","up for","off"],"answer":2,"explanation":"make up for 意为“弥补、补偿”，与 lost time 呼应。make up with 是“与某人和解”，语义不合。","mnemonic":"make up for，弥补损失 for。"},{"id":"v7","category":"vocab","tag":"affect 与 effect","stem":"The new policy will ______ every student in this university.","options":["effect","effort","afford","affect"],"answer":3,"explanation":"空格处需要动词“影响”，用 affect；effect 多作名词“效果、影响”。afford 是“负担得起”，语义不合。","mnemonic":"affect 是动词（a=action），effect 是名词。"},{"id":"v8","category":"vocab","tag":"adapt 与 adopt","stem":"It took him a while to ______ himself to the new environment.","options":["adapt","adopt","admit","advise"],"answer":0,"explanation":"adapt oneself to 意为“使自己适应”；adopt 是“收养、采纳”。易错点：两词只差一个字母，结合 to the new environment 判断。","mnemonic":"adapt 适应（a 对 a），adopt 收养。"},{"id":"v9","category":"vocab","tag":"逻辑连接词","stem":"He is not lazy at all; ______, he works harder than most of his classmates.","options":["in addition","as a result","on the contrary","in other words"],"answer":2,"explanation":"前句否定 lazy，后句说他更努力，前后是转折否定关系，用 on the contrary（恰恰相反）。","mnemonic":"先否定再反说，on the contrary。"},{"id":"v10","category":"vocab","tag":"distinguish between...and...","stem":"Can you distinguish ______ a real diamond and a fake one?","options":["from","among","with","between"],"answer":3,"explanation":"distinguish between A and B 意为“区分 A 与 B”，与句中的 and 构成固定搭配；distinguish A from B 是另一种结构，此处不能用。","mnemonic":"有 and 就 between，没 and 用 from。"},{"id":"n1","category":"nonfinite","tag":"现在分词完成式","stem":"______ reading the book, he returned it to the library.","options":["Having finished","Finish","Finished","To finishing"],"answer":0,"explanation":"读完书发生在还书之前，且主语 he 是动作的执行者，用 Having finished 表先完成的主动动作。易错点：动作有先后时要用完成式。","mnemonic":"先做完再做，Having done 打头。"},{"id":"n2","category":"nonfinite","tag":"ask sb not to do","stem":"The teacher asked us ______ noise in class.","options":["don't make","not make","not to make","no make"],"answer":2,"explanation":"ask sb (not) to do sth，否定词 not 放在不定式 to 之前。易错点：不要写成 to not make 或 don't make。","mnemonic":"ask 后面 not to，否定紧贴 to 前。"},{"id":"n3","category":"nonfinite","tag":"see sb do","stem":"I saw him ______ the street just now.","options":["to cross","crossed","crosses","cross"],"answer":3,"explanation":"感官动词 see 后接宾语 + 动词原形，表看到动作全过程；see sb doing 则强调动作正在进行。易错点：see 后不能接 to do。","mnemonic":"see、hear、watch 后跟原形。"},{"id":"n4","category":"nonfinite","tag":"过去分词作状语","stem":"______ in 1900, the house is now more than a hundred years old.","options":["Built","Building","Build","To build"],"answer":0,"explanation":"house 与 build 是被动关系（房子被建造），用过去分词 Built 作状语。判定规则：先看逻辑主语与动词是主动还是被动。","mnemonic":"主语被动用 done，主动用 doing。"},{"id":"n5","category":"nonfinite","tag":"It's no use doing","stem":"It's no use ______ over spilt milk.","options":["cry","to cry","crying","cried"],"answer":2,"explanation":"It's no use / no good 后接动名词 doing，表“做……没用”。这是固定句型，不能接不定式。","mnemonic":"no use、no good，后面跟 doing。"},{"id":"n6","category":"nonfinite","tag":"suggest doing","stem":"He suggested ______ a short break after two hours of work.","options":["to take","take","took","taking"],"answer":3,"explanation":"suggest 表“建议做某事”接动名词 doing，不接不定式；suggest that 从句则用虚拟语气 (should) do。易错点：suggest sb to do 是错误用法。","mnemonic":"suggest、avoid、finish 都跟 doing。"},{"id":"n7","category":"nonfinite","tag":"序数词 + 不定式","stem":"The first person ______ at the office this morning was Mr. Li.","options":["arrive","to arrive","arrived","arrives"],"answer":1,"explanation":"名词前有 first、last、only 等词修饰时，后接不定式 to do 作定语。易错点：不要用 arrived 造成双谓语。","mnemonic":"first、last、only 后面 to do。"},{"id":"n8","category":"nonfinite","tag":"with 复合结构","stem":"With the work ______, he went home happily.","options":["doing","do","done","to doing"],"answer":2,"explanation":"with + 宾语 + 分词的复合结构中，work 与 do 是被动且已完成，用过去分词 done。判定规则：看宾语与动词的主被动关系。","mnemonic":"with 结构看关系，被动完成用 done。"},{"id":"n9","category":"nonfinite","tag":"avoid doing","stem":"She avoided ______ questions about her past.","options":["answering","to answer","answer","answered"],"answer":0,"explanation":"avoid 后接动名词 doing，表“避免做某事”，不接不定式。易错点：与 want、decide 等接 to do 的动词区分。","mnemonic":"avoid 躲开 doing，不碰 to do。"},{"id":"n10","category":"nonfinite","tag":"分词作状语（被动）","stem":"______ from the top of the hill, the city looks very beautiful.","options":["Seeing","To see","Seen","See"],"answer":2,"explanation":"逻辑主语 the city 与 see 是被动关系（城市被看），用过去分词 Seen；若主语是人则用 Seeing。易错点：先找逻辑主语再定主被动。","mnemonic":"看主语谁被看，被动 Seen 开头。"},{"id":"t1","category":"tense","tag":"将来完成时","stem":"By the time you arrive tomorrow, we ______ the work.","options":["finish","will have finished","finished","have finish"],"answer":1,"explanation":"by the time + 将来时间，主句用将来完成时 will have done，表到那时已经完成。","mnemonic":"by + 将来，will have done。"},{"id":"t2","category":"tense","tag":"现在完成时 + since","stem":"He ______ in this factory since 2010.","options":["has worked","works","worked","work"],"answer":0,"explanation":"since + 过去时间点，主句用现在完成时 has worked，表从过去持续到现在。易错点：不能用一般过去时 worked 与 since 连用。","mnemonic":"见 since 用完成，has/have + done。"},{"id":"t3","category":"tense","tag":"一般过去时被动语态","stem":"The bridge ______ last year and it is now open to traffic.","options":["built","builds","is build","was built"],"answer":3,"explanation":"bridge 与 build 是被动关系，last year 表过去，用 was built。判定规则：先定语态（主被动），再定时间。","mnemonic":"物被做 + 过去时间，was/were done。"},{"id":"t4","category":"tense","tag":"过去进行时","stem":"She ______ TV when I called her last night.","options":["was watching","watches","watch","has watch"],"answer":0,"explanation":"when 引导的过去动作发生时，另一个动作正在进行，用过去进行时 was watching。易错点：长动作进行时，短动作用过去时。","mnemonic":"when 来打断，进行时在先。"},{"id":"t5","category":"tense","tag":"主将从现","stem":"If it ______ tomorrow, we will stay at home.","options":["will rain","rained","rains","rain"],"answer":2,"explanation":"条件状语从句中用一般现在时表将来，主句用 will，这就是“主将从现”。易错点：从句里不能出现 will。","mnemonic":"主句 will，从句现在时。"},{"id":"t6","category":"tense","tag":"将来时被动语态","stem":"The sports meeting ______ next Friday if the weather is fine.","options":["held","has held","holding","will be held"],"answer":3,"explanation":"meeting 与 hold 是被动关系，next Friday 表将来，用 will be held。易错点：漏掉 be 写成 will held。","mnemonic":"将来被动 will be done。"},{"id":"t7","category":"tense","tag":"had been 与 had gone","stem":"He said that he ______ to Beijing twice.","options":["had gone","had been","has been","goes"],"answer":1,"explanation":"had been to 表“去过”（已回来），与次数 twice 呼应；had gone to 表“去了还没回”，不能与次数连用。主句 said 为过去，从句用过去完成时。","mnemonic":"been 去过回来了，gone 去了没回来。"},{"id":"t8","category":"tense","tag":"过去完成时","stem":"By the end of last year, he ______ 5,000 English words.","options":["has learned","learns","had learned","learn"],"answer":2,"explanation":"by the end of + 过去时间，用过去完成时 had done，表到过去某时已经完成。易错点：与 by + 将来时间的 will have done 区分。","mnemonic":"by + 过去，had done。"},{"id":"t9","category":"tense","tag":"现在完成时被动语态","stem":"The letter ______ yet, so we have to wait.","options":["hasn't been sent","hasn't sent","didn't send","not sent"],"answer":0,"explanation":"letter 与 send 是被动关系，yet 用于现在完成时否定句，用 hasn't been sent。易错点：漏掉 been 变成主动语态。","mnemonic":"yet 在句尾，完成被动 has been done。"},{"id":"t10","category":"tense","tag":"现在进行时","stem":"Look! The children ______ in the river.","options":["swim","swam","swimming","are swimming"],"answer":3,"explanation":"Look! 提示动作正在发生，用现在进行时 are swimming。易错点：进行时不能漏掉 be 动词。","mnemonic":"Look、Listen 开头，进行时跟上。"},{"id":"c1","category":"clause","tag":"although 让步从句","stem":"______ he was very tired, he kept working until midnight.","options":["Although","Because","Unless","If"],"answer":0,"explanation":"前后语义转折（累却继续工作），用 Although 表让步。易错点：although 不能与 but 连用，只能二选一。","mnemonic":"虽然 although，后面不加 but。"},{"id":"c2","category":"clause","tag":"as soon as 时间从句","stem":"I will call you ______ I arrive at the hotel.","options":["unless","so that","as soon as","in case"],"answer":2,"explanation":"“一到酒店就打电话”，用 as soon as 引导时间状语从句，从句用现在时表将来（主将从现）。","mnemonic":"一……就……，as soon as。"},{"id":"c3","category":"clause","tag":"so that 目的从句","stem":"He ran very fast ______ he could catch the early bus.","options":["because","although","unless","so that"],"answer":3,"explanation":"跑得快是为了赶上车，表目的用 so that，常与 can/could 连用。易错点：so that 表目的时从句多带情态动词。","mnemonic":"为了目的 so that，情态动词常相伴。"},{"id":"c4","category":"clause","tag":"as long as 条件从句","stem":"______ you work hard, you will surely pass the exam.","options":["As long as","Although","Because of","Despite"],"answer":0,"explanation":"“只要努力就能通过”，as long as 表条件。Because of、Despite 后接名词短语，不能接从句。","mnemonic":"只要 as long as，条件从句它来带。"},{"id":"c5","category":"clause","tag":"such...that 结果从句","stem":"It was ______ a cold day that we stayed at home all day.","options":["so","very","such","too"],"answer":2,"explanation":"such + a + 形容词 + 名词 + that 表结果；so 的结构是 so + 形容词 + a + 名词。空格后已有 a cold day，只能用 such。","mnemonic":"such a 冷天，so 冷 a 天。"},{"id":"c6","category":"clause","tag":"because 原因从句","stem":"He didn't go to school yesterday ______ he was ill.","options":["so","but","or","because"],"answer":3,"explanation":"后句是没去上学的原因，用 because。易错点：because 不能与 so 连用，一句中只能出现一个。","mnemonic":"because 和 so，只能留一个。"},{"id":"c7","category":"clause","tag":"unless 条件从句","stem":"You will fail the exam ______ you work harder from now on.","options":["if","because","unless","although"],"answer":2,"explanation":"unless = if not，“除非更努力，否则会不及格”，从句用现在时表将来。易错点：unless 本身含否定，从句不再加 not。","mnemonic":"unless 就是 if not。"},{"id":"c8","category":"clause","tag":"as if 从句","stem":"She speaks English ______ she were a native speaker.","options":["even if","as if","now that","as long as"],"answer":1,"explanation":"as if 意为“好像”，从句与事实相反用虚拟语气 were。易错点：even if 是“即使”，语义不合。","mnemonic":"as if 好像，动词往过去退。"},{"id":"c9","category":"clause","tag":"as 时间从句","stem":"______ time goes on, my memory seems to get worse.","options":["With","For","By","As"],"answer":3,"explanation":"As time goes on 意为“随着时间的推移”，as 引导时间状语从句；with 是介词，后接名词不接从句。","mnemonic":"随着时间 As 开头，with 后面跟名词。"},{"id":"c10","category":"clause","tag":"Hardly...when 句型","stem":"Hardly had he arrived at the station ______ it began to rain.","options":["than","when","then","that"],"answer":1,"explanation":"Hardly/Scarcely...when 与 No sooner...than 是固定搭配，意为“一……就……”，主句用过去完成时。易错点：两组搭配不能混用。","mnemonic":"Hardly 配 when，No sooner 配 than。"},{"id":"w1","category":"wordclass","tag":"冠词 a / an","stem":"He is ______ honest boy and everyone likes him.","options":["an","a","the","/"],"answer":0,"explanation":"honest 的 h 不发音，首音是元音，用 an。判定规则：a/an 看读音不看字母，如 an hour、a university。","mnemonic":"看音不看形，元音开头用 an。"},{"id":"w2","category":"wordclass","tag":"the more...the more 句型","stem":"The more you practice, ______ you will become.","options":["better","the best","the better","good"],"answer":2,"explanation":"“越……越……”结构两边都要用 the + 比较级，后半句不能漏掉 the。","mnemonic":"越来越好，the 加比较级两边跑。"},{"id":"w3","category":"wordclass","tag":"形容词比较级","stem":"This book is ______ than that one.","options":["interesting","most interesting","interestinger","more interesting"],"answer":3,"explanation":"than 提示用比较级；多音节形容词 interesting 用 more + 原形，不能加 -er。","mnemonic":"见 than 用比较级，长词前面加 more。"},{"id":"w4","category":"wordclass","tag":"neither 主谓一致","stem":"Neither of the answers ______ correct.","options":["is","are","be","were"],"answer":0,"explanation":"Neither of + 复数名词作主语，谓语用单数 is。易错点：不要被 answers 的复数形式误导。","mnemonic":"neither、either，谓语单数记心里。"},{"id":"w5","category":"wordclass","tag":"比较级 + any other","stem":"She is taller than ______ in her class.","options":["any girl","all girls","any other girl","every girl"],"answer":2,"explanation":"她本身是班里的一员，比较时要把自己排除在外，用 any other girl。易错点：用 any girl 就把自己也比进去了，逻辑错误。","mnemonic":"同类比较加 other，把自己排除在外。"},{"id":"w6","category":"wordclass","tag":"each 与 every","stem":"______ of the students has a dictionary.","options":["Every","All","Both","Each"],"answer":3,"explanation":"Each of + 复数名词，谓语用单数 has；every 不能接 of 短语，all/both 后谓语应用复数。","mnemonic":"each of 可以，every of 不行。"},{"id":"w7","category":"wordclass","tag":"冠词与乐器/球类","stem":"He plays ______ piano very well, but he can't play ______ basketball.","options":["the; the","/; the","the; /","/; /"],"answer":2,"explanation":"乐器前加 the（play the piano），球类运动前不加冠词（play basketball）。","mnemonic":"乐器加 the，球类不加。"},{"id":"w8","category":"wordclass","tag":"fast 表钟表快","stem":"My watch is five minutes ______.","options":["faster","fast","quick","earlier"],"answer":1,"explanation":"表钟表走得快用 fast，走得慢用 slow；faster 是比较级，不能这样用。易错点：不要用 quick 描述钟表。","mnemonic":"表快 fast，表慢 slow。"},{"id":"w9","category":"wordclass","tag":"数词 thousand","stem":"There are about ______ students in our school.","options":["two thousands","thousands","two thousand of","two thousand"],"answer":3,"explanation":"thousand 前有具体数字 two 时不加 s、不加 of；thousands of 表概数“成千上万”。","mnemonic":"有数没 s，没数 thousands of。"},{"id":"w10","category":"wordclass","tag":"代词宾格","stem":"The teacher asked Tom and ______ to clean the classroom.","options":["I","my","me","mine"],"answer":2,"explanation":"ask sb to do，空格与 Tom 并列作 ask 的宾语，用宾格 me。易错点：并列结构中代词格要与位置一致。","mnemonic":"动词后面作宾语，宾格 me 来站。"},{"id":"s1","category":"subjunctive","tag":"与现在事实相反","stem":"If I ______ you, I would accept the offer.","options":["were","am","be","is"],"answer":0,"explanation":"与现在事实相反的虚拟条件句，be 动词一律用 were，不分人称。易错点：不要写 If I was you（考试中视为错误）。","mnemonic":"If I were you，were 不分你我他。"},{"id":"s2","category":"subjunctive","tag":"与过去事实相反","stem":"If he had studied hard last year, he ______ the exam then.","options":["will pass","would pass","would have passed","passes"],"answer":2,"explanation":"条件句 had done，主句用 would have done，表与过去事实相反。易错点：主句漏掉 have 变成 would pass 是常见错误。","mnemonic":"过去虚拟，had done 配 would have done。"},{"id":"s3","category":"subjunctive","tag":"wish 从句","stem":"I wish I ______ fly like a bird.","options":["can","could","will","may"],"answer":1,"explanation":"wish 后接虚拟语气，与现在愿望相反用过去式，can 变 could。易错点：wish 从句不能用 will 表将来愿望，要用 would。","mnemonic":"wish 后面动词退一步。"},{"id":"s4","category":"subjunctive","tag":"suggest that 虚拟","stem":"He suggested that we ______ early tomorrow morning.","options":["left","leaves","leaving","leave"],"answer":3,"explanation":"suggest 表“建议”时，that 从句用 (should) + 动词原形，should 可省略。易错点：suggest 表“表明”时不用虚拟语气。","mnemonic":"建议命令要求，that 后原形（should 省）。"},{"id":"s5","category":"subjunctive","tag":"It's time + 过去式","stem":"It's high time we ______ home.","options":["went","go","will go","going"],"answer":0,"explanation":"It's (high) time + 主语 + 动词过去式，表“早该做某事了”，含虚拟意味。","mnemonic":"It's time 后面，动词用过去式。"},{"id":"s6","category":"subjunctive","tag":"与现在事实相反","stem":"If I ______ a lot of money, I would travel around the world.","options":["have","will have","had","has"],"answer":2,"explanation":"主句 would travel 提示虚拟语气，与现在事实相反，条件句用过去式 had。判定规则：先看主句有没有 would/could。","mnemonic":"主句 would，从句过去式。"},{"id":"s7","category":"subjunctive","tag":"as if 虚拟","stem":"She talks as if she ______ everything.","options":["knows","know","will know","knew"],"answer":3,"explanation":"as if 从句与事实相反（她并非什么都知道），用过去式 knew。易错点：as if 表真实情况时才用陈述语气。","mnemonic":"as if 好像，事实相反退一步。"},{"id":"s8","category":"subjunctive","tag":"without 含蓄虚拟","stem":"Without your help yesterday, I ______ the task on time.","options":["can't finish","couldn't have finished","won't finish","don't finish"],"answer":1,"explanation":"without 引导含蓄虚拟条件，yesterday 提示与过去相反，主句用 couldn't have finished。","mnemonic":"Without 打头，主句 would/could have done。"},{"id":"s9","category":"subjunctive","tag":"demand that 虚拟（被动）","stem":"The teacher demanded that the work ______ before Friday.","options":["finished","finishes","be finished","finishing"],"answer":2,"explanation":"demand that 从句用 (should) + 动词原形；work 与 finish 是被动关系，用 be finished。易错点：虚拟 + 被动时 be 不能省。","mnemonic":"demand 后 that，should 省略用原形。"},{"id":"s10","category":"subjunctive","tag":"would rather 虚拟","stem":"I'd rather you ______ tomorrow.","options":["come","came","will come","coming"],"answer":1,"explanation":"would rather + 主语 + 动词过去式，表希望对方做某事（与将来事实相对）。易错点：tomorrow 表将来，动词却要用过去式。","mnemonic":"would rather 你做，动词用过去式。"}]};
+
+  var CUSTOM_KEY = "jack-learning-site-cards-v1";
+  var PSYCH_KEY = "jack-learning-site-psychology-v1";
+  var ENGLISH_KEY = "jack-learning-site-english-v1";
+  var storageOk = true;
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(ch){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+    });
+  }
+  function pct(n,d){ return d ? Math.round(n / d * 100) : 0; }
+  function shuffle(arr){
+    var a = arr.slice();
+    for(var i = a.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function storageGet(key){
+    try{
+      var raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : null;
+    }catch(e){
+      storageOk = false;
+      return null;
+    }
+  }
+  function storageSet(key,value){
+    try{
+      localStorage.setItem(key, JSON.stringify(value));
+      return true;
+    }catch(e){
+      storageOk = false;
+      updateStorageNotes();
+      return false;
+    }
+  }
+  function updateStorageNotes(){
+    ["psych-storage-note","english-storage-note"].forEach(function(id){
+      var el = $(id);
+      if(el) el.classList.toggle("show", !storageOk);
+    });
+  }
+
+  /* ---------------- 首页与自定义卡片 ---------------- */
+  var builtinCards = [
+    {
+      id:"psychology",
+      name:"心卷 · 心理学刷题",
+      link:"#psychology",
+      desc:"45 道期末练习题：30 道单选、15 道多选，答完立即看解析。",
+      cat:"学习",
+      glyph:"心",
+      tone:"",
+      file:"45 题 · 单选 + 多选",
+      keywords:"心理学 心卷 期末 单选 多选"
+    },
+    {
+      id:"english",
+      name:"英语刷题复习",
+      link:"#english",
+      desc:"陕西专升本英语前 6 大考点 60 道仿真题，带错题本和收藏。",
+      cat:"学习",
+      glyph:"英",
+      tone:"green",
+      file:"60 题 · 六大考点",
+      keywords:"英语 专升本 陕西 词汇 语法 错题本 收藏"
+    }
+  ];
+
+  function loadCustom(){
+    var list = storageGet(CUSTOM_KEY);
+    if(!Array.isArray(list)) return [];
+    return list.filter(function(c){
+      return c && typeof c.name === "string" && typeof c.link === "string";
+    }).map(function(c){
+      return {
+        id:String(c.id || (Date.now() + Math.random())),
+        name:c.name,
+        link:c.link,
+        desc:typeof c.desc === "string" ? c.desc : "",
+        cat:["学习","工具","其他"].indexOf(c.cat) >= 0 ? c.cat : "其他",
+        custom:true
+      };
+    });
+  }
+  var customCards = loadCustom();
+  var activeHomeCat = "全部";
+  var confirmDeleteId = null;
+  var confirmDeleteTimer = null;
+
+  function saveCustom(){ storageSet(CUSTOM_KEY, customCards); }
+  function glyphOf(card){
+    if(card.glyph) return card.glyph;
+    var t = card.name.trim();
+    return t ? t.charAt(0) : "页";
+  }
+  function toneOf(card){
+    if(card.tone !== undefined) return card.tone;
+    return card.cat === "工具" ? "gold" : (card.cat === "其他" ? "green" : "");
+  }
+  function cardProgress(card){
+    if(card.id === "psychology"){
+      var p = psychStats();
+      return p.answered ? "已完成 " + p.answered + "/45 · 答对 " + p.correct + " 题" : "还没开始，点开就能刷";
+    }
+    if(card.id === "english"){
+      var done = Object.keys(englishState.per).length;
+      return done ? "已刷 " + done + "/60 · 错题 " + englishState.wrong.length + " · 收藏 " + englishState.fav.length : "还没开始，点开就能刷";
+    }
+    return "自己添加 · 只在当前浏览器可见";
+  }
+  function isExternal(link){ return /^https?:\/\//i.test(link); }
+
+  function renderHome(){
+    var q = $("search").value.trim().toLowerCase();
+    var all = builtinCards.concat(customCards);
+    var shown = all.filter(function(c){
+      if(activeHomeCat !== "全部" && c.cat !== activeHomeCat) return false;
+      if(!q) return true;
+      return (c.name + " " + c.desc + " " + c.link + " " + c.cat + " " + (c.keywords || "")).toLowerCase().indexOf(q) >= 0;
+    });
+
+    $("home-grid").innerHTML = shown.map(function(c){
+      var external = c.custom && isExternal(c.link);
+      var del = "";
+      if(c.custom){
+        var confirming = confirmDeleteId === c.id;
+        del = '<button class="del' + (confirming ? " confirm" : "") + '" type="button" data-del="' + esc(c.id) + '">' +
+          (confirming ? "再点一次删除" : "删除") + "</button>";
+      }
+      return '<article class="site-card">' +
+        '<div class="card-top"><div class="glyph ' + toneOf(c) + '" aria-hidden="true">' + esc(glyphOf(c)) + '</div>' +
+        '<span class="tag">' + esc(c.cat) + "</span></div>" +
+        '<h2><a class="card-link" href="' + esc(c.link) + '"' + (external ? ' target="_blank" rel="noopener noreferrer"' : "") + ">" + esc(c.name) + "</a></h2>" +
+        "<p>" + esc(c.desc || "点开这个网页继续学习。") + "</p>" +
+        '<div class="progress-line">' + esc(cardProgress(c)) + "</div>" +
+        '<div class="card-foot"><span class="file">' + esc(c.file || c.link) + "</span>" + del +
+        '<span class="go">打开<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>' +
+      "</article>";
+    }).join("");
+
+    $("home-empty").classList.toggle("show", shown.length === 0);
+    $("home-count").textContent = "共 " + all.length + " 个网页" + (shown.length !== all.length ? "，显示 " + shown.length + " 个" : "");
+
+    Array.prototype.forEach.call(document.querySelectorAll("[data-del]"), function(btn){
+      btn.addEventListener("click", function(){
+        var id = btn.getAttribute("data-del");
+        if(confirmDeleteId === id){
+          customCards = customCards.filter(function(c){ return c.id !== id; });
+          confirmDeleteId = null;
+          saveCustom();
+          renderHome();
+        }else{
+          confirmDeleteId = id;
+          renderHome();
+          clearTimeout(confirmDeleteTimer);
+          confirmDeleteTimer = setTimeout(function(){ confirmDeleteId = null; renderHome(); }, 3000);
+        }
+      });
+    });
+  }
+
+  $("search").addEventListener("input", renderHome);
+  Array.prototype.forEach.call(document.querySelectorAll("[data-home-cat]"), function(chip){
+    chip.addEventListener("click", function(){
+      activeHomeCat = chip.getAttribute("data-home-cat");
+      Array.prototype.forEach.call(document.querySelectorAll("[data-home-cat]"), function(c){
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      renderHome();
+    });
+  });
+
+  var addPanel = $("add-panel");
+  var toggleAdd = $("toggle-add");
+  function setAddPanel(open){
+    addPanel.classList.toggle("open", open);
+    toggleAdd.setAttribute("aria-expanded", open ? "true" : "false");
+    if(open) $("f-name").focus();
+  }
+  toggleAdd.addEventListener("click", function(){ setAddPanel(!addPanel.classList.contains("open")); });
+  $("cancel-add").addEventListener("click", function(){
+    setAddPanel(false);
+    $("form-err").classList.remove("show");
+  });
+  function showFormErr(msg){
+    var err = $("form-err");
+    err.textContent = msg;
+    err.classList.add("show");
+  }
+  $("add-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = $("f-name").value.trim();
+    var link = $("f-link").value.trim();
+    var desc = $("f-desc").value.trim();
+    if(!name){ showFormErr("先给网页起个名字吧。"); $("f-name").focus(); return; }
+    if(!link){ showFormErr("网页链接还没填，请填完整链接，比如 https://example.com/notes。"); $("f-link").focus(); return; }
+    if(/^www\./i.test(link)) link = "https://" + link;
+    var hasScheme = /^[a-z][a-z0-9+.-]*:/i.test(link);
+    if(hasScheme && !/^(https?|mailto):/i.test(link)){
+      showFormErr("这个链接不能用，请填 http、https 开头的网页链接。");
+      $("f-link").focus();
+      return;
+    }
+    $("form-err").classList.remove("show");
+    customCards.push({
+      id:String(Date.now()) + "-" + Math.random().toString(36).slice(2,8),
+      name:name,
+      link:link,
+      desc:desc,
+      cat:$("f-cat").value,
+      custom:true
+    });
+    saveCustom();
+    $("add-form").reset();
+    $("f-cat").value = "学习";
+    setAddPanel(false);
+    activeHomeCat = "全部";
+    Array.prototype.forEach.call(document.querySelectorAll("[data-home-cat]"), function(c){
+      c.setAttribute("aria-pressed", c.getAttribute("data-home-cat") === "全部" ? "true" : "false");
+    });
+    $("search").value = "";
+    renderHome();
+  });
+
+  /* ---------------- 心理学 ---------------- */
+  var psychQuestions = PSYCH_DATA.choices || [];
+  var psychState = loadPsychState();
+  var psychFilter = "all";
+  var psychPinnedId = null;
+  var psychResetArmed = false;
+  var psychResetTimer = null;
+
+  function loadPsychState(){
+    var saved = storageGet(PSYCH_KEY) || storageGet("xinjuan-html-v1") || storageGet("xinjuan-quiz-v1");
+    var state = { picks:{}, graded:{} };
+    if(!saved || typeof saved !== "object") return state;
+    if(saved.picks && typeof saved.picks === "object"){
+      Object.keys(saved.picks).forEach(function(id){
+        if(Array.isArray(saved.picks[id])){
+          state.picks[id] = saved.picks[id].filter(function(k){ return typeof k === "string"; });
+        }
+      });
+    }
+    if(Array.isArray(saved.graded)){
+      saved.graded.forEach(function(id){ if(typeof id === "string") state.graded[id] = true; });
+    }else if(saved.graded && typeof saved.graded === "object"){
+      Object.keys(saved.graded).forEach(function(id){ if(saved.graded[id]) state.graded[id] = true; });
+    }
+    return state;
+  }
+  function savePsych(){ storageSet(PSYCH_KEY, psychState); }
+  function psychPicked(id){ return psychState.picks[id] || []; }
+  function sameSet(a,b){
+    if(a.length !== b.length) return false;
+    return a.slice().sort().join("\u0001") === b.slice().sort().join("\u0001");
+  }
+  function psychIsCorrect(q){ return !!psychState.graded[q.id] && sameSet(psychPicked(q.id), q.answer); }
+  function psychIsWrong(q){ return !!psychState.graded[q.id] && !sameSet(psychPicked(q.id), q.answer); }
+  function psychStats(){
+    var answered = 0, correct = 0, points = 0, single = 0, multi = 0, wrong = 0;
+    psychQuestions.forEach(function(q){
+      if(q.kind === "single") single++; else multi++;
+      if(psychState.graded[q.id]){
+        answered++;
+        if(sameSet(psychPicked(q.id), q.answer)){
+          correct++;
+          points += q.points || 0;
+        }else{
+          wrong++;
+        }
+      }
+    });
+    return {
+      total:psychQuestions.length,
+      answered:answered,
+      correct:correct,
+      points:points,
+      totalPoints:psychQuestions.reduce(function(sum,q){ return sum + (q.points || 0); },0),
+      single:single,
+      multi:multi,
+      wrong:wrong,
+      open:psychQuestions.length - answered,
+      accuracy:answered ? pct(correct, answered) : null
+    };
+  }
+  function psychVisible(q){
+    if(q.id === psychPinnedId) return true;
+    if(psychFilter === "single") return q.kind === "single";
+    if(psychFilter === "multi") return q.kind === "multi";
+    if(psychFilter === "open") return !psychState.graded[q.id];
+    if(psychFilter === "wrong") return psychIsWrong(q);
+    return true;
+  }
+  function psychQuestionHtml(q){
+    var picked = psychPicked(q.id);
+    var graded = !!psychState.graded[q.id];
+    var ok = psychIsCorrect(q);
+    var stateText = graded ? (ok ? "回答正确" : "回答错误") : (q.kind === "multi" && picked.length ? "已选 " + picked.length + " 项" : "未完成");
+    var options = q.options.map(function(option){
+      var on = picked.indexOf(option.key) >= 0;
+      var isAnswer = q.answer.indexOf(option.key) >= 0;
+      var cls = "option";
+      var flag = "";
+      if(!graded && on) cls += " selected";
+      if(graded && isAnswer && on){ cls += " correct"; flag = "答对"; }
+      if(graded && isAnswer && !on){ cls += " missed"; flag = "应选"; }
+      if(graded && !isAnswer && on){ cls += " wrong-pick"; flag = "误选"; }
+      return '<button class="' + cls + '" type="button" data-psych-option="' + esc(q.id) + '" data-key="' + esc(option.key) + '"' +
+        ' aria-pressed="' + (on ? "true" : "false") + '"' + (graded ? " disabled" : "") + ">" +
+        '<span class="key">' + esc(option.key) + '</span><span class="opt-text">' + esc(option.text) + "</span>" +
+        (flag ? '<span class="flag">' + flag + "</span>" : "") +
+      "</button>";
+    }).join("");
+
+    var actions = "";
+    if(!graded && q.kind === "multi"){
+      actions = '<div class="q-actions"><button class="submit-btn" type="button" data-psych-submit="' + esc(q.id) + '"' +
+        (picked.length ? "" : " disabled") + ">提交答案</button>" +
+        '<span class="note">可多选，选完再提交。</span></div>';
+    }else if(graded){
+      actions = '<div class="q-actions"><button class="redo-btn" type="button" data-psych-redo="' + esc(q.id) + '">再做一次</button></div>';
+    }
+
+    var feedback = "";
+    if(graded){
+      feedback = '<div class="feedback ' + (ok ? "ok" : "bad") + '" role="status">' +
+        '<div class="verdict">' + (ok ? "回答正确" : "回答错误") + " · 正确答案：" + esc(q.answer.slice().sort().join("、")) + "</div>" +
+        "<p>" + esc(q.explain) + "</p></div>";
+    }
+
+    return '<article class="question' + (graded ? (ok ? " ok" : " bad") : "") + '" id="psych-' + esc(q.id) + '">' +
+      '<div class="q-top"><span class="q-no">' + (q.no < 10 ? "0" : "") + q.no + '</span>' +
+      '<span class="q-meta">' + (q.kind === "single" ? "单项选择" : "多项选择") + " · " + q.points + ' 分</span>' +
+      '<span class="q-state ' + (graded ? (ok ? "ok" : "bad") : "") + '">' + esc(stateText) + "</span></div>" +
+      '<p class="stem">' + esc(q.stem) + "</p>" +
+      '<div class="options" role="group" aria-label="第 ' + q.no + ' 题选项">' + options + "</div>" +
+      actions + feedback +
+    "</article>";
+  }
+
+  function renderPsych(preserveScroll, focusSelector){
+    var y = preserveScroll ? window.scrollY : 0;
+    var s = psychStats();
+    $("psych-nav-stat").textContent = "已完成 " + s.answered + "/" + s.total + " · 得分 " + s.points + "/" + s.totalPoints;
+    $("psych-stats").innerHTML =
+      '<div class="stat"><div class="label">已完成</div><div class="value">' + s.answered + '<small> / ' + s.total + ' 题</small></div></div>' +
+      '<div class="stat"><div class="label">答对</div><div class="value">' + s.correct + '<small> 题</small></div></div>' +
+      '<div class="stat"><div class="label">得分</div><div class="value">' + s.points + '<small> / ' + s.totalPoints + ' 分</small></div></div>' +
+      '<div class="stat"><div class="label">正确率</div><div class="value">' + (s.accuracy === null ? "—" : s.accuracy + "%") + "</div></div>";
+    var progress = pct(s.answered, s.total);
+    $("psych-fill").style.width = progress + "%";
+    $("psych-progress").setAttribute("aria-valuenow", String(progress));
+
+    var filters = [
+      ["all","全部",s.total],
+      ["single","单选",s.single],
+      ["multi","多选",s.multi],
+      ["open","未完成",s.open],
+      ["wrong","错题",s.wrong]
+    ];
+    $("psych-filters").innerHTML = filters.map(function(item){
+      return '<button class="chip" type="button" data-psych-filter="' + item[0] + '" aria-pressed="' +
+        (psychFilter === item[0] ? "true" : "false") + '">' + item[1] + '<span class="n">' + item[2] + "</span></button>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("[data-psych-filter]"), function(btn){
+      btn.addEventListener("click", function(){
+        psychFilter = btn.getAttribute("data-psych-filter");
+        psychPinnedId = null;
+        renderPsych(false);
+      });
+    });
+
+    var shown = psychQuestions.filter(psychVisible);
+    var html = "";
+    var seenSingle = false, seenMulti = false;
+    shown.forEach(function(q){
+      if((psychFilter === "all" || psychFilter === "single") && q.kind === "single" && !seenSingle){
+        html += '<div class="section-head"><h2>一、单项选择题</h2><p>30 题，每题 2 分，点选后立即判对错。</p></div>';
+        seenSingle = true;
+      }
+      if((psychFilter === "all" || psychFilter === "multi") && q.kind === "multi" && !seenMulti){
+        html += '<div class="section-head"><h2>二、多项选择题</h2><p>15 题，每题 2 分，选完后提交。</p></div>';
+        seenMulti = true;
+      }
+      html += psychQuestionHtml(q);
+    });
+    if(!shown.length){
+      html = '<div class="empty show"><strong>' +
+        (psychFilter === "wrong" ? "还没有错题" : psychFilter === "open" ? "全部完成了" : "这一组现在是空的") +
+        "</strong>" +
+        (psychFilter === "wrong" ? "答错的题会自动收在这里，方便回头重做。" :
+         psychFilter === "open" ? "45 道题都已经完成，可以去错题里再巩固一遍。" : "换一个筛选看看。") +
+        "</div>";
+    }
+    $("psych-list").innerHTML = '<div class="question-list">' + html + "</div>";
+    updateStorageNotes();
+
+    if(preserveScroll) window.scrollTo(0, y);
+    if(focusSelector){
+      var target = document.querySelector(focusSelector);
+      if(target) target.focus({ preventScroll:true });
+    }
+  }
+
+  $("psych-list").addEventListener("click", function(ev){
+    var optionBtn = ev.target.closest("[data-psych-option]");
+    var submitBtn = ev.target.closest("[data-psych-submit]");
+    var redoBtn = ev.target.closest("[data-psych-redo]");
+
+    if(optionBtn){
+      var id = optionBtn.getAttribute("data-psych-option");
+      var key = optionBtn.getAttribute("data-key");
+      var q = psychQuestions.filter(function(item){ return item.id === id; })[0];
+      if(!q || psychState.graded[id]) return;
+      psychPinnedId = id;
+      if(q.kind === "single"){
+        psychState.picks[id] = [key];
+        psychState.graded[id] = true;
+        savePsych();
+        renderPsych(true, '[data-psych-redo="' + id + '"]');
+      }else{
+        var picked = psychPicked(id).slice();
+        if(picked.indexOf(key) >= 0) picked = picked.filter(function(k){ return k !== key; });
+        else picked.push(key);
+        psychState.picks[id] = picked.sort();
+        savePsych();
+        renderPsych(true, '[data-psych-option="' + id + '"][data-key="' + key + '"]');
+      }
+      return;
+    }
+    if(submitBtn){
+      var submitId = submitBtn.getAttribute("data-psych-submit");
+      if(!psychPicked(submitId).length) return;
+      psychPinnedId = submitId;
+      psychState.graded[submitId] = true;
+      savePsych();
+      renderPsych(true, '[data-psych-redo="' + submitId + '"]');
+      return;
+    }
+    if(redoBtn){
+      var redoId = redoBtn.getAttribute("data-psych-redo");
+      psychPinnedId = redoId;
+      delete psychState.picks[redoId];
+      delete psychState.graded[redoId];
+      savePsych();
+      renderPsych(true, '[data-psych-option="' + redoId + '"]');
+    }
+  });
+
+  $("psych-reset").addEventListener("click", function(){
+    var btn = $("psych-reset");
+    if(!psychResetArmed){
+      psychResetArmed = true;
+      btn.textContent = "确定清空？再点一次确认";
+      btn.classList.add("confirm");
+      clearTimeout(psychResetTimer);
+      psychResetTimer = setTimeout(function(){
+        psychResetArmed = false;
+        btn.textContent = "清空心理学记录";
+        btn.classList.remove("confirm");
+      }, 4000);
+      return;
+    }
+    clearTimeout(psychResetTimer);
+    psychResetArmed = false;
+    btn.textContent = "清空心理学记录";
+    btn.classList.remove("confirm");
+    psychState = { picks:{}, graded:{} };
+    psychFilter = "all";
+    psychPinnedId = null;
+    savePsych();
+    renderPsych(false);
+  });
+
+  /* ---------------- 英语 ---------------- */
+  var englishCategories = ENGLISH_DATA.categories || [];
+  var englishQuestions = ENGLISH_DATA.questions || [];
+  var englishById = {};
+  var englishCatByKey = {};
+  englishQuestions.forEach(function(q){ englishById[q.id] = q; });
+  englishCategories.forEach(function(c){ englishCatByKey[c.key] = c; });
+  var englishColors = {
+    vocab:"#315f9d", nonfinite:"#47734a", tense:"#a83226",
+    clause:"#9a6414", wordclass:"#277083", subjunctive:"#6a4a9e"
+  };
+  var englishState = loadEnglishState();
+  var englishScreen = "menu";
+  var englishRound = null;
+  var englishResetArmed = false;
+  var englishResetTimer = null;
+
+  function loadEnglishState(){
+    var saved = storageGet(ENGLISH_KEY) || storageGet("yingyu-shuati-v1");
+    var state = { per:{}, wrong:[], fav:[], tries:0, correct:0 };
+    if(!saved || typeof saved !== "object") return state;
+    if(saved.per && typeof saved.per === "object"){
+      Object.keys(saved.per).forEach(function(id){
+        var p = saved.per[id];
+        if(englishById[id] && p && typeof p === "object"){
+          state.per[id] = {
+            tries:Math.max(0, Number(p.tries) || 0),
+            correct:Math.max(0, Number(p.correct) || 0)
+          };
+        }
+      });
+    }
+    if(Array.isArray(saved.wrong)){
+      state.wrong = saved.wrong.filter(function(id){ return !!englishById[id]; });
+    }
+    if(Array.isArray(saved.fav)){
+      state.fav = saved.fav.filter(function(id){ return !!englishById[id]; });
+    }
+    state.tries = Math.max(0, Number(saved.tries) || 0);
+    state.correct = Math.max(0, Number(saved.correct) || 0);
+    return state;
+  }
+  function saveEnglish(){ storageSet(ENGLISH_KEY, englishState); }
+  function englishCatStats(key){
+    var done = 0, tries = 0, correct = 0;
+    englishQuestions.forEach(function(q){
+      if(q.category !== key) return;
+      var p = englishState.per[q.id];
+      if(p){ done++; tries += p.tries; correct += p.correct; }
+    });
+    return { done:done, tries:tries, correct:correct };
+  }
+
+  function showEnglishScreen(screen){
+    englishScreen = screen;
+    $("english-menu").hidden = screen !== "menu";
+    $("english-quiz").hidden = screen !== "quiz";
+    $("english-result").hidden = screen !== "result";
+  }
+  function renderEnglishMenu(){
+    var done = Object.keys(englishState.per).length;
+    var accuracy = englishState.tries ? pct(englishState.correct, englishState.tries) + "%" : "—";
+    $("english-nav-stat").textContent = "已刷 " + done + "/" + englishQuestions.length + " · 错题 " + englishState.wrong.length;
+    $("english-stats").innerHTML =
+      '<div class="stat"><div class="label">已刷题目</div><div class="value">' + done + '<small> / ' + englishQuestions.length + '</small></div></div>' +
+      '<div class="stat"><div class="label">总正确率</div><div class="value">' + accuracy + "</div></div>" +
+      '<div class="stat"><div class="label">错题本</div><div class="value">' + englishState.wrong.length + '<small> 题</small></div></div>' +
+      '<div class="stat"><div class="label">收藏</div><div class="value">' + englishState.fav.length + '<small> 题</small></div></div>';
+    var progress = pct(done, englishQuestions.length);
+    $("english-fill").style.width = progress + "%";
+    $("english-progress").setAttribute("aria-valuenow", String(progress));
+
+    $("english-wrong").disabled = englishState.wrong.length === 0;
+    $("english-wrong-count").textContent = englishState.wrong.length ? englishState.wrong.length + " 道待攻克，答对后自动移出。" : "暂无错题，答错后会自动收进来。";
+    $("english-fav").disabled = englishState.fav.length === 0;
+    $("english-fav-count").textContent = englishState.fav.length ? englishState.fav.length + " 道收藏，集中再刷一遍。" : "暂无收藏，刷题时点收藏即可。";
+
+    $("english-cats").innerHTML = englishCategories.map(function(c){
+      var s = englishCatStats(c.key);
+      var share = pct(c.freq, 480);
+      return '<article class="cat-card">' +
+        '<div class="cat-head"><h3>' + esc(c.name) + '</h3><span class="freq">考频 ' + c.freq + "/480 · " + share + "%</span></div>" +
+        '<div class="freq-track"><div class="freq-fill" style="width:' + Math.max(share,4) + "%;background:" + (englishColors[c.key] || "#ad4b27") + '"></div></div>' +
+        '<div class="cat-desc">' + esc(c.desc) + "</div>" +
+        '<div class="cat-meta"><span>已刷 ' + s.done + '/10</span><span>' +
+          (s.tries ? "正确率 " + pct(s.correct, s.tries) + "%" : "还没刷过") + "</span></div>" +
+        '<button class="cat-start" type="button" data-english-cat="' + esc(c.key) + '">刷这 10 题</button>' +
+      "</article>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("[data-english-cat]"), function(btn){
+      btn.addEventListener("click", function(){ startEnglishRound("cat:" + btn.getAttribute("data-english-cat")); });
+    });
+    updateStorageNotes();
+  }
+
+  function englishIdsForMode(mode){
+    if(mode === "random") return shuffle(englishQuestions.map(function(q){ return q.id; })).slice(0,20);
+    if(mode === "wrong") return shuffle(englishState.wrong.slice());
+    if(mode === "fav") return shuffle(englishState.fav.slice());
+    if(mode.indexOf("cat:") === 0){
+      var key = mode.slice(4);
+      return englishQuestions.filter(function(q){ return q.category === key; }).map(function(q){ return q.id; });
+    }
+    return [];
+  }
+  function startEnglishRound(mode){
+    var ids = englishIdsForMode(mode);
+    if(!ids.length){
+      renderEnglishMenu();
+      showEnglishScreen("menu");
+      return;
+    }
+    englishRound = { mode:mode, ids:ids, idx:0, answers:[], answered:false, selected:null, order:[], correctIdx:0 };
+    setupEnglishQuestion();
+    showEnglishScreen("quiz");
+    renderEnglishQuestion();
+    window.scrollTo(0,0);
+  }
+  function setupEnglishQuestion(){
+    var q = englishById[englishRound.ids[englishRound.idx]];
+    englishRound.order = shuffle([0,1,2,3]);
+    englishRound.correctIdx = englishRound.order.indexOf(q.answer);
+    englishRound.answered = false;
+    englishRound.selected = null;
+  }
+  function updateEnglishFavButton(){
+    if(!englishRound) return;
+    var id = englishRound.ids[englishRound.idx];
+    var on = englishState.fav.indexOf(id) >= 0;
+    var btn = $("quiz-fav");
+    btn.textContent = on ? "★ 已收藏" : "☆ 收藏";
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  function renderEnglishQuestion(){
+    var q = englishById[englishRound.ids[englishRound.idx]];
+    var cat = englishCatByKey[q.category];
+    $("quiz-count").textContent = "第 " + (englishRound.idx + 1) + " / " + englishRound.ids.length + " 题";
+    var progress = pct(englishRound.idx + (englishRound.answered ? 1 : 0), englishRound.ids.length);
+    $("quiz-fill").style.width = progress + "%";
+    $("quiz-progress").setAttribute("aria-valuenow", String(progress));
+    $("quiz-cat").textContent = cat ? cat.name : q.category;
+    $("quiz-cat").style.background = englishColors[q.category] || "#ad4b27";
+    $("quiz-tag").textContent = q.tag;
+    $("quiz-stem").textContent = q.stem;
+    updateEnglishFavButton();
+
+    var letters = ["A","B","C","D"];
+    $("quiz-options").innerHTML = englishRound.order.map(function(originalIdx, shownIdx){
+      var cls = "option";
+      var flag = "";
+      if(englishRound.answered && shownIdx === englishRound.correctIdx){ cls += " correct"; flag = "正确答案"; }
+      else if(englishRound.answered && shownIdx === englishRound.selected){ cls += " wrong-pick"; flag = "你的选择"; }
+      return '<button class="' + cls + '" type="button" data-english-option="' + shownIdx + '"' +
+        ' aria-pressed="' + (englishRound.selected === shownIdx ? "true" : "false") + '"' +
+        (englishRound.answered ? " disabled" : "") + ">" +
+        '<span class="key">' + letters[shownIdx] + '</span><span class="opt-text">' + esc(q.options[originalIdx]) + "</span>" +
+        (flag ? '<span class="flag">' + flag + "</span>" : "") +
+      "</button>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("[data-english-option]"), function(btn){
+      btn.addEventListener("click", function(){ answerEnglish(Number(btn.getAttribute("data-english-option"))); });
+    });
+
+    if(englishRound.answered){
+      var last = englishRound.answers[englishRound.answers.length - 1];
+      var ok = last && last.id === q.id && last.ok;
+      var letters2 = ["A","B","C","D"];
+      $("quiz-feedback").innerHTML =
+        '<div class="feedback ' + (ok ? "ok" : "bad") + '" role="status">' +
+          '<div class="verdict">' + (ok ? "答对了" : "答错了，正确答案是 " + letters2[englishRound.correctIdx]) +
+          (last && last.removedFromWrong ? "，这道题已移出错题本" : "") +
+          (!ok ? "，已加入错题本" : "") + "</div>" +
+          "<p>" + esc(q.explanation) + "</p>" +
+          '<div class="mnemonic">速记：' + esc(q.mnemonic) + "</div>" +
+        "</div>";
+      $("quiz-next").hidden = false;
+      $("quiz-next").textContent = englishRound.idx + 1 >= englishRound.ids.length ? "看本轮结果" : "下一题";
+    }else{
+      $("quiz-feedback").innerHTML = "";
+      $("quiz-next").hidden = true;
+    }
+  }
+  function answerEnglish(shownIdx){
+    if(!englishRound || englishRound.answered) return;
+    var q = englishById[englishRound.ids[englishRound.idx]];
+    var ok = shownIdx === englishRound.correctIdx;
+    var wasWrong = englishState.wrong.indexOf(q.id) >= 0;
+    englishRound.answered = true;
+    englishRound.selected = shownIdx;
+
+    var per = englishState.per[q.id] || { tries:0, correct:0 };
+    per.tries++;
+    if(ok) per.correct++;
+    englishState.per[q.id] = per;
+    englishState.tries++;
+    if(ok) englishState.correct++;
+    if(ok && wasWrong){
+      englishState.wrong = englishState.wrong.filter(function(id){ return id !== q.id; });
+    }else if(!ok && !wasWrong){
+      englishState.wrong.push(q.id);
+    }
+    saveEnglish();
+    englishRound.answers.push({ id:q.id, cat:q.category, ok:ok, removedFromWrong:ok && wasWrong });
+    renderEnglishQuestion();
+    $("quiz-next").focus({ preventScroll:true });
+  }
+  function finishEnglishRound(){
+    var total = englishRound.answers.length;
+    var correct = englishRound.answers.filter(function(a){ return a.ok; }).length;
+    var rate = pct(correct,total);
+    $("result-correct").textContent = correct;
+    $("result-total").textContent = total;
+    $("result-msg").textContent =
+      rate >= 90 ? "这一轮很稳，保持手感。" :
+      rate >= 70 ? "不错，错题已经收进错题本，回头再刷一遍就牢了。" :
+      rate >= 50 ? "过半了。先看错题解析，再去错题本重刷。" :
+                   "别灰心，先把这轮错题的解析和速记看一遍，再重刷。";
+    $("result-rows").innerHTML = englishCategories.map(function(c){
+      var list = englishRound.answers.filter(function(a){ return a.cat === c.key; });
+      if(!list.length) return "";
+      var ok = list.filter(function(a){ return a.ok; }).length;
+      return '<div class="result-row"><strong>' + esc(c.name) + "</strong><span>" + ok + " / " + list.length +
+        "</span><span>" + pct(ok,list.length) + "%</span></div>";
+    }).join("");
+    $("result-wrong").disabled = englishState.wrong.length === 0;
+    $("result-wrong").textContent = englishState.wrong.length ? "刷错题本（" + englishState.wrong.length + "）" : "错题本已清空";
+    showEnglishScreen("result");
+    window.scrollTo(0,0);
+    $("result-title").focus({ preventScroll:true });
+  }
+
+  $("english-random").addEventListener("click", function(){ startEnglishRound("random"); });
+  $("english-wrong").addEventListener("click", function(){ startEnglishRound("wrong"); });
+  $("english-fav").addEventListener("click", function(){ startEnglishRound("fav"); });
+  $("quiz-quit").addEventListener("click", function(){
+    englishRound = null;
+    renderEnglishMenu();
+    showEnglishScreen("menu");
+    window.scrollTo(0,0);
+  });
+  $("quiz-next").addEventListener("click", function(){
+    if(!englishRound) return;
+    if(englishRound.idx + 1 >= englishRound.ids.length){
+      finishEnglishRound();
+    }else{
+      englishRound.idx++;
+      setupEnglishQuestion();
+      renderEnglishQuestion();
+      window.scrollTo(0,0);
+    }
+  });
+  $("quiz-fav").addEventListener("click", function(){
+    if(!englishRound) return;
+    var id = englishRound.ids[englishRound.idx];
+    var i = englishState.fav.indexOf(id);
+    if(i >= 0) englishState.fav.splice(i,1);
+    else englishState.fav.push(id);
+    saveEnglish();
+    updateEnglishFavButton();
+  });
+  $("result-again").addEventListener("click", function(){
+    if(englishRound) startEnglishRound(englishRound.mode);
+  });
+  $("result-wrong").addEventListener("click", function(){ startEnglishRound("wrong"); });
+  $("result-menu").addEventListener("click", function(){
+    englishRound = null;
+    renderEnglishMenu();
+    showEnglishScreen("menu");
+    window.scrollTo(0,0);
+  });
+  $("english-reset").addEventListener("click", function(){
+    var btn = $("english-reset");
+    if(!englishResetArmed){
+      englishResetArmed = true;
+      btn.textContent = "确定清空全部记录？再点一次确认";
+      btn.classList.add("confirm");
+      clearTimeout(englishResetTimer);
+      englishResetTimer = setTimeout(function(){
+        englishResetArmed = false;
+        btn.textContent = "重置英语全部记录";
+        btn.classList.remove("confirm");
+      }, 4000);
+      return;
+    }
+    clearTimeout(englishResetTimer);
+    englishResetArmed = false;
+    btn.textContent = "重置英语全部记录";
+    btn.classList.remove("confirm");
+    englishState = { per:{}, wrong:[], fav:[], tries:0, correct:0 };
+    englishRound = null;
+    saveEnglish();
+    renderEnglishMenu();
+    showEnglishScreen("menu");
+  });
+
+  /* ---------------- 站内路由 ---------------- */
+  function currentRoute(){
+    var hash = window.location.hash.replace(/^#/, "");
+    if(hash === "psychology" || hash === "english") return hash;
+    return "home";
+  }
+  function renderRoute(focusHeading){
+    var route = currentRoute();
+    $("view-home").hidden = route !== "home";
+    $("view-psychology").hidden = route !== "psychology";
+    $("view-english").hidden = route !== "english";
+
+    if(route === "home"){
+      document.title = "jack 的学习网站";
+      renderHome();
+      if(focusHeading) $("home-title").focus({ preventScroll:true });
+    }else if(route === "psychology"){
+      document.title = "心卷 · 心理学刷题 | jack 的学习网站";
+      renderPsych(false);
+      if(focusHeading) $("psych-title").focus({ preventScroll:true });
+    }else{
+      document.title = "英语刷题复习 | jack 的学习网站";
+      renderEnglishMenu();
+      showEnglishScreen(englishScreen);
+      if(englishScreen === "quiz" && englishRound) renderEnglishQuestion();
+      if(focusHeading) $("english-title").focus({ preventScroll:true });
+    }
+    window.scrollTo(0,0);
+    updateStorageNotes();
+  }
+  window.addEventListener("hashchange", function(){ renderRoute(true); });
+  renderRoute(false);
+})();
+</script>
+
+<div class="update-toast" id="update-toast" hidden>
+  <span>网站有新版本了</span>
+  <button type="button" id="update-reload">刷新用新版</button>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 添加到手机桌面 ---------- */
+  var card = document.getElementById("install-card");
+  var btn = document.getElementById("install-btn");
+  var steps = document.getElementById("install-steps");
+  var deferredPrompt = null;
+
+  function isStandalone(){
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true;
+  }
+
+  if(isStandalone()){
+    /* 已经从桌面图标打开，就不再显示安装卡片。 */
+    if(card) card.hidden = true;
+  }else if(card && btn && steps){
+    /* 按当前手机把对应的说明排到前面。 */
+    var ua = window.navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && "ontouchend" in document);
+    if(isIOS){
+      var iosSteps = document.getElementById("install-steps-ios");
+      if(iosSteps && steps.firstChild) steps.insertBefore(iosSteps, steps.firstChild);
+    }
+
+    window.addEventListener("beforeinstallprompt", function(event){
+      /* 留住浏览器的安装弹窗，点按钮时一键安装。 */
+      event.preventDefault();
+      deferredPrompt = event;
+    });
+
+    window.addEventListener("appinstalled", function(){
+      deferredPrompt = null;
+      card.hidden = true;
+    });
+
+    btn.addEventListener("click", function(){
+      if(deferredPrompt){
+        var promptEvent = deferredPrompt;
+        deferredPrompt = null;
+        var showInstallPrompt = promptEvent.prompt.bind(promptEvent);
+        showInstallPrompt();
+        if(promptEvent.userChoice && promptEvent.userChoice.then){
+          promptEvent.userChoice.then(function(choice){
+            if(choice && choice.outcome === "accepted"){
+              card.hidden = true;
+            }else{
+              /* 没装成时展开手动步骤，照着点也能加到桌面。 */
+              steps.classList.add("open");
+              btn.setAttribute("aria-expanded", "true");
+            }
+          }).catch(function(){ /* 忽略，用户还能再点按钮看步骤 */ });
+        }
+        return;
+      }
+      /* 浏览器没给一键安装（iPhone、国产浏览器等）：展开分步说明。 */
+      var open = steps.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  /* ---------- 离线缓存与新版提示 ---------- */
+  if(!("serviceWorker" in navigator)) return;
+  if(window.location.protocol !== "http:" && window.location.protocol !== "https:") return;
+
+  var hadController = !!navigator.serviceWorker.controller;
+  var updateShown = false;
+  function showUpdateToast(){
+    if(updateShown || !hadController) return;
+    updateShown = true;
+    var toast = document.getElementById("update-toast");
+    if(toast) toast.hidden = false;
+  }
+  var reloadBtn = document.getElementById("update-reload");
+  if(reloadBtn){
+    reloadBtn.addEventListener("click", function(){ window.location.reload(); });
+  }
+  navigator.serviceWorker.addEventListener("controllerchange", showUpdateToast);
+
+  function registerSW(){
+    /* sw.js 与 index.html 同目录；相对路径保证 GitHub Pages 子路径下作用域正确。
+       在没有 sw.js 的预览环境里注册会失败，静默跳过即可，页面照常使用。 */
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function(registration){
+      registration.addEventListener("updatefound", function(){
+        var worker = registration.installing;
+        if(!worker) return;
+        worker.addEventListener("statechange", function(){
+          if(worker.state === "installed") showUpdateToast();
+        });
+      });
+      document.addEventListener("visibilitychange", function(){
+        if(document.visibilityState === "visible") registration.update().catch(function(){});
+      });
+    }).catch(function(){ /* 预览或不支持时不打扰用户 */ });
+  }
+
+  if(document.readyState === "complete"){
+    registerSW();
+  }else{
+    window.addEventListener("load", registerSW);
+  }
+})();
+</script>
+</body>
+</html>
